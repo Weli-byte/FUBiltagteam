@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-12-03T00:00:00Z",
+  "case_id": "TOY-001",
+  "source": {
+    "dataset": "TOY",
+    "mask_version": "yapay-v1"
+  },
+  "voxel_spacing_mm": [
+    0.8,
+    0.8,
+    1.0
+  ],
+  "root_id": 0,
+  "nodes": [
+    {
+      "id": 0,
+      "x": 60.0,
+      "y": -10.0,
+      "z": 0.0,
+      "type": "root",
+      "segment_id": null
+    },
+    {
+      "id": 1,
+      "x": 45.0,
+      "y": 0.0,
+      "z": 15.0,
+      "type": "branch",
+      "segment_id": null
+    },
+    {
+      "id": 2,
+      "x": 80.0,
+      "y": 0.0,
+      "z": 15.0,
+      "type": "branch",
+      "segment_id": null
+    },
+    {
+      "id": 3,
+      "x": 35.0,
+      "y": 10.0,
+      "z": 30.0,
+      "type": "branch",
+      "segment_id": null
+    },
+    {
+      "id": 4,
+      "x": 50.0,
+      "y": 10.0,
+      "z": 35.0,
+      "type": "branch",
+      "segment_id": null
+    },
+    {
+      "id": 5,
+      "x": 75.0,
+      "y": 10.0,
+      "z": 35.0,
+      "type": "branch",
+      "segment_id": null
+    },
+    {
+      "id": 6,
+      "x": 95.0,
+      "y": 10.0,
+      "z": 30.0,
+      "type": "branch",
+      "segment_id": null
+    },
+    {
+      "id": 7,
+      "x": 30.0,
+      "y": 20.0,
+      "z": 45.0,
+      "type": "leaf",
+      "segment_id": 1
+    },
+    {
+      "id": 8,
+      "x": 40.0,
+      "y": 25.0,
+      "z": 40.0,
+      "type": "leaf",
+      "segment_id": 2
+    },
+    {
+      "id": 9,
+      "x": 48.0,
+      "y": 22.0,
+      "z": 50.0,
+      "type": "leaf",
+      "segment_id": 3
+    },
+    {
+      "id": 10,
+      "x": 56.0,
+      "y": 25.0,
+      "z": 45.0,
+      "type": "leaf",
+      "segment_id": 4
+    },
+    {
+      "id": 11,
+      "x": 70.0,
+      "y": 22.0,
+      "z": 50.0,
+      "type": "leaf",
+      "segment_id": 5
+    },
+    {
+      "id": 12,
+      "x": 80.0,
+      "y": 25.0,
+      "z": 45.0,
+      "type": "leaf",
+      "segment_id": 6
+    },
+    {
+      "id": 13,
+      "x": 92.0,
+      "y": 22.0,
+      "z": 50.0,
+      "type": "leaf",
+      "segment_id": 7
+    },
+    {
+      "id": 14,
+      "x": 102.0,
+      "y": 25.0,
+      "z": 42.0,
+      "type": "leaf",
+      "segment_id": 8
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1,
+      "length_mm": 23.452079,
+      "radius_mm": 4.74
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "length_mm": 26.925824,
+      "radius_mm": 4.74
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "length_mm": 20.615528,
+      "radius_mm": 3.74
+    },
+    {
+      "from": 1,
+      "to": 4,
+      "length_mm": 22.912878,
+      "radius_mm": 3.74
+    },
+    {
+      "from": 2,
+      "to": 5,
+      "length_mm": 22.912878,
+      "radius_mm": 3.74
+    },
+    {
+      "from": 2,
+      "to": 6,
+      "length_mm": 23.452079,
+      "radius_mm": 3.74
+    },
+    {
+      "from": 3,
+      "to": 7,
+      "length_mm": 18.708287,
+      "radius_mm": 2.96
+    },
+    {
+      "from": 3,
+      "to": 8,
+      "length_mm": 18.708287,
+      "radius_mm": 2.96
+    },
+    {
+      "from": 4,
+      "to": 9,
+      "length_mm": 19.313208,
+      "radius_mm": 2.96
+    },
+    {
+      "from": 4,
+      "to": 10,
+      "length_mm": 19.0,
+      "radius_mm": 2.96
+    },
+    {
+      "from": 5,
+      "to": 11,
+      "length_mm": 19.849433,
+      "radius_mm": 2.96
+    },
+    {
+      "from": 5,
+      "to": 12,
+      "length_mm": 18.708287,
+      "radius_mm": 2.96
+    },
+    {
+      "from": 6,
+      "to": 13,
+      "length_mm": 23.515952,
+      "radius_mm": 2.96
+    },
+    {
+      "from": 6,
+      "to": 14,
+      "length_mm": 20.445048,
+      "radius_mm": 2.96
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "length_mm": 10.0,
+      "radius_mm": 2.0
+    }
+  ]
+}

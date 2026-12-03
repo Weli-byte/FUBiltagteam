@@ -1,38 +1,39 @@
+# Veri ve büyük dosyalar (asla git'e girmez)
+data/
+*.nii
+*.nii.gz
+*.dcm
+*.nrrd
+
+# Model ağırlıkları
+*.pth
+*.ckpt
+*.pt
+*.onnx
+
+# Sonuçlar (büyük çıktılar yerelde kalır; teslim edilecekler ayrıca eklenir)
+results/
+
+# Gizli bilgiler
+.env
+.env.*
+
 # Python
 __pycache__/
 *.py[cod]
 .venv/
-*.egg-info/
-.mypy_cache/
-.ruff_cache/
+venv/
 .pytest_cache/
+.ruff_cache/
 .ipynb_checkpoints/
-
-# Secrets and local config
-.env
-.env.*
-!.env.example
-
-# Data and model artifacts (tracked by DVC, never by git)
-# data/ contents are added with `dvc add`, which writes its own .gitignore entries
-*.h5
-*.h5ad
-*.parquet
-*.ckpt
-*.pt
-*.pth
-mlruns/
-mlartifacts/
-wandb/
+*.egg-info/
 
 # Web
-node_modules/
-.next/
+web/node_modules/
+web/dist/
 
-# OS / editor
-.DS_Store
-.idea/
+# Editör / işletim sistemi
 .vscode/
-
-mlflow.db
-outputs/
+.idea/
+.DS_Store
+Thumbs.db

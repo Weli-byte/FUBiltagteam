@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-12-03T00:00:00Z",
+  "profile_id": "P-002",
+  "age": 67,
+  "primary_site": "colon",
+  "tmb": 6.1,
+  "msi_score": 0.8,
+  "msi_status": "MSS",
+  "fga": 0.32,
+  "mutations": {
+    "KRAS": 0,
+    "BRAF": 0,
+    "TP53": 1,
+    "APC": 1,
+    "SMAD4": 0,
+    "PIK3CA": 0
+  }
+}

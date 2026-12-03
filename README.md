@@ -1,64 +1,56 @@
-# ONKOS
+# Hastaya Özgü Karaciğer İçi Metastaz Simülasyonu ve Kolorektal Organ Riski
 
-Yapay zeka destekli multimodal dijital onkoloji **araştırma prototipi** (TEKNOFEST + TÜBİTAK 2209-A).
+> **Araştırma prototipi — klinik karar aracı değildir.** Yalnızca açık ve anonim veri setleri kullanılır.
 
-> **Önemli:** ONKOS bir araştırma prototipidir. Klinik tanı veya tedavi kararı için kullanılmaz;
-> hiçbir çıktısı "kesin tanı" veya "reçete" olarak sunulmaz. Diffusion simülasyonu klinik olarak
-> doğrulanmış bir tahmin değil, kavramsal bir dijital ikiz gösterimidir (tedavi öncesi/sonrası
-> eşleşmiş TCGA görüntüsü yoktur).
+Fırat Üniversitesi Yazılım Mühendisliği · 4 kişilik ekip · 6 sprint.
 
-## Modüller ve sahipleri
+Proje, kolorektal kanserin yayılımını iki parçada ele alır:
 
-| Modül | Paket | Sahip |
+1. **Karaciğer içi metastaz simülasyonu.** Hastanın BT'sinden portal ven çizgesi çıkarılır. Tümör hücreleri bu ağaçta rastgele yürütülür ve 8 Couinaud segmentinin olasılığı aralıklarıyla hesaplanır.
+2. **Hastaya koşullu organ riski (yalnızca kolorektal).** Yaş, primer yer, TMB, MSI ve mutasyonlardan organ başına metastaz olasılığı ve en sık organ kümeleri çıkarılır. Model MSK-MET ile eğitilir ve tarayıcıda çalışır.
+
+Araştırma soruları:
+- **RS1:** Portal damar geometrisi, segment hacmine dayalı taban tahminden daha iyi mi öngörür?
+- **RS2:** Hasta özelliklerine bağlı model, kolorektal genel ortalamasından daha doğru ve daha iyi kalibre mi?
+
+## Depo düzeni
+
+| Klasör | İçerik | Sahibi |
 |---|---|---|
-| 1. ViT + ABMIL histopatoloji | `models/histo` | Nisa |
-| 2. Omics Encoder + Cross-Attention | `models/omics` | Proje lideri |
-| 3a. GNN ilaç önerisi | `models/gnn` | İdil |
-| 3b. RAG + LLM rapor | `models/rag_llm` | Proje lideri |
-| 4. Conditional Diffusion (kavramsal) | `models/diffusion` | Proje lideri |
-| 5. XAI (GradCAM / Attention) | `models/xai` | Yusuf |
-| Backend API | `services/api` | İdil |
-| Frontend | `apps/web` | Yusuf |
-
-Mimari ve veri akışı: [docs/architecture.md](docs/architecture.md). Kararlar: [docs/adr/](docs/adr/).
-
-## Klasör yapısı
-
-```
-.
-├── models/           AI modülleri: histo/ omics/ gnn/ rag_llm/ diffusion/ xai/
-├── services/api/     FastAPI backend
-├── onkos/            Ortak paket: common/ (seed, config, log), contracts/ (sürümlü Pydantic şemaları)
-├── apps/web/         React/Next.js arayüzü
-├── data/             raw/ interim/ processed/ (git'te değil, DVC ile)
-├── configs/          YAML konfigürasyonları (model/data/train grupları)
-├── scripts/          Çalıştırılabilir betikler (hello_world.py)
-├── infra/            Dockerfile, docker-compose, bulut betikleri
-├── docs/             Mimari, ADR'ler, rehberler
-├── notebooks/        Keşif defterleri
-└── tests/            Testler (modül sınırı testi dahil)
-```
+| `src/imaging` | BT dönüşümü, maskeler, nnU-Net | İdil, Kübra |
+| `src/graph` | Damar çizgesi, segment atama | Kübra |
+| `src/sim` | Hücre yürüyüşü, belirsizlik, taban tahmin | Weli |
+| `src/layer1` | Organ riski modeli | Kübra |
+| `web/` | Statik gösterim sitesi | Yusuf |
+| `docs/schemas` | 7 JSON teslim şeması (v1.0) | Weli |
+| `docs/examples` | Geçerli/geçersiz örnek dosyalar (yapay) | Weli |
+| `tools/` | Doğrulama ve yardımcı betikler | herkes |
+| `tests/` | pytest testleri | herkes |
+| `data/` | Ham ve işlenmiş veri (**git dışı**) | İdil |
 
 ## Kurulum
 
-Gereksinimler: [uv](https://docs.astral.sh/uv/) (Python 3.11'i kendisi indirir), git.
-
 ```bash
-git clone https://github.com/Weli-byte/FUBiltagteam.git
-cd FUBiltagteam
-uv sync                       # Python 3.11 + bağımlılıklar
-uv run pre-commit install     # commit öncesi kontroller
-uv run pytest                 # kurulum doğrulaması
+conda env create -f environment.yml
+conda activate fubiltag
+pre-commit install
 ```
 
-TCGA veri indirme: [docs/veri_indirme_rehberi.md](docs/veri_indirme_rehberi.md).
+Conda kullanmıyorsan: `python -m venv .venv` ve `pip install -r requirements-dev.txt` (Python 3.11).
 
-Omics ön işleme (1.4): [docs/omics_on_isleme.md](docs/omics_on_isleme.md).
+## Komutlar
 
-Modüller arası veri sözleşmesi ve değişiklik süreci: [docs/veri_sozlesmesi.md](docs/veri_sozlesmesi.md).
+```bash
+pytest -q                                   # testler
+python tools/validate.py                    # tüm örnekleri şemalara karşı sına
+python tools/validate.py dosya.json --schema graph   # kendi teslim dosyanı doğrula
+python tools/make_examples.py               # örnek dosyaları yeniden üret
+ruff check . && black --check .             # kod biçimi
+```
 
-Eğitim araçları (torch, MLflow, DVC) ve Docker/Colab/AWS kurulumu: [docs/ortam_kurulumu.md](docs/ortam_kurulumu.md).
+## Çalışma kuralları (özet)
 
-Kalite kontrolleri: `uv run ruff check . && uv run black --check . && uv run mypy && uv run pytest`
-
-Katkı kuralları için [CONTRIBUTING.md](CONTRIBUTING.md).
+- Sıra her sprintte aynı: **Weli → İdil → Kübra → Yusuf**. Ayrıntı: `docs/kurallar.md`.
+- `main` korumalıdır. Her iş ayrı dalda yapılır (`kisi/konu`) ve Pull Request ile gelir. En az bir kişi inceler ve CI yeşil olmalıdır.
+- Ekip, verileri yalnızca `docs/schemas` altındaki dosya biçimleriyle birbirine verir. Şema değişikliği yalnızca Weli onayı, sürüm artışı ve duyuruyla yapılır.
+- Kararlar `docs/kararlar.md`, riskler `docs/risks.md` dosyasında tutulur.

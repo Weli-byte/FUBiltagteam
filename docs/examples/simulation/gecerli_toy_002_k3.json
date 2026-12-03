@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-12-03T00:00:00Z",
+  "case_id": "TOY-002",
+  "params": {
+    "k": 3,
+    "n_cells": 100000,
+    "seed": 1,
+    "prune_mm": 3,
+    "radius_noise": [
+      0.85,
+      1.15
+    ],
+    "loss_lambda": 0.0
+  },
+  "segments": [
+    {
+      "id": 1,
+      "p_mean": 0.017676,
+      "p_lo": 0.016859,
+      "p_hi": 0.018493,
+      "volume_ml": null,
+      "baseline_p": null
+    },
+    {
+      "id": 2,
+      "p_mean": 0.072635,
+      "p_lo": 0.071026,
+      "p_hi": 0.074244,
+      "volume_ml": null,
+      "baseline_p": null
+    },
+    {
+      "id": 3,
+      "p_mean": 0.096677,
+      "p_lo": 0.094846,
+      "p_hi": 0.098509,
+      "volume_ml": null,
+      "baseline_p": null
+    },
+    {
+      "id": 4,
+      "p_mean": 0.141407,
+      "p_lo": 0.139248,
+      "p_hi": 0.143567,
+      "volume_ml": null,
+      "baseline_p": null
+    },
+    {
+      "id": 5,
+      "p_mean": 0.187652,
+      "p_lo": 0.185232,
+      "p_hi": 0.190072,
+      "volume_ml": null,
+      "baseline_p": null
+    },
+    {
+      "id": 6,
+      "p_mean": 0.093125,
+      "p_lo": 0.091323,
+      "p_hi": 0.094926,
+      "volume_ml": null,
+      "baseline_p": null
+    },
+    {
+      "id": 7,
+      "p_mean": 0.130833,
+      "p_lo": 0.128743,
+      "p_hi": 0.132923,
+      "volume_ml": null,
+      "baseline_p": null
+    },
+    {
+      "id": 8,
+      "p_mean": 0.249765,
+      "p_lo": 0.247082,
+      "p_hi": 0.252448,
+      "volume_ml": null,
+      "baseline_p": null
+    }
+  ],
+  "lobes": {
+    "right": 0.661376,
+    "left": 0.310719,
+    "caudate": 0.017676
+  },
+  "unassigned_fraction": 0.010229,
+  "graph_perturbation": {
+    "runs": 200,
+    "p_lo": [
+      0.014141,
+      0.058108,
+      0.077342,
+      0.113126,
+      0.150122,
+      0.0745,
+      0.104666,
+      0.199812
+    ],
+    "p_hi": [
+      0.021211,
+      0.087162,
+      0.116012,
+      0.169688,
+      0.225182,
+      0.11175,
+      0.157,
+      0.299718
+    ]
+  }
+}

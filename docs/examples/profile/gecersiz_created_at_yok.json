@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "profile_id": "P-001",
+  "age": 58,
+  "primary_site": "rectum",
+  "tmb": 45.2,
+  "msi_score": 25.3,
+  "msi_status": "MSI-H",
+  "fga": 0.05,
+  "mutations": {
+    "KRAS": 1,
+    "BRAF": 0,
+    "TP53": 1,
+    "APC": 1,
+    "SMAD4": 0,
+    "PIK3CA": 0
+  }
+}

@@ -2,31 +2,25 @@ repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v4.6.0
     hooks:
-      - id: trailing-whitespace
-      - id: end-of-file-fixer
+      - id: check-json
       - id: check-yaml
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
       - id: check-added-large-files
-        args: ["--maxkb=500"]
+        args: ["--maxkb=2048"]
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.5.7
+    rev: v0.5.0
     hooks:
       - id: ruff
-        args: ["--fix"]
   - repo: https://github.com/psf/black
-    rev: 24.8.0
+    rev: 24.4.2
     hooks:
       - id: black
-  - repo: https://github.com/pre-commit/mirrors-mypy
-    rev: v1.11.2
-    hooks:
-      - id: mypy
-        additional_dependencies: ["pydantic>=2.6", "omegaconf>=2.3", "pytest>=8.0", "types-PyYAML", "types-requests"]
-        files: ^(onkos|models|services|tests)/
   - repo: local
     hooks:
-      - id: forbid-data-in-git
-        name: veri dosyaları git'e eklenemez (DVC kullanın)
-        language: fail
-        entry: "data/raw, data/interim ve data/processed altındaki veri dosyaları git'e girmez; 'dvc add' kullanın"
-        files: ^data/(raw|interim|processed)/
-        exclude: ^data/(raw|interim|processed)/(\.gitkeep|\.gitignore|.*\.dvc)$
+      - id: validate-schemas
+        name: JSON şema doğrulaması
+        entry: python tools/validate.py
+        language: system
+        pass_filenames: false
+        files: ^docs/(schemas|examples)/
