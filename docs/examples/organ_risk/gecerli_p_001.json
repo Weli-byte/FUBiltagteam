@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-12-03T00:00:00Z",
+  "profile_id": "P-001",
+  "model_version": "layer1-ornek",
+  "organs": [
+    {
+      "name": "liver",
+      "p_mean": 0.31,
+      "p_lo": 0.24,
+      "p_hi": 0.39,
+      "baseline_p": 0.52
+    },
+    {
+      "name": "lung",
+      "p_mean": 0.22,
+      "p_lo": 0.15,
+      "p_hi": 0.3,
+      "baseline_p": 0.27
+    },
+    {
+      "name": "peritoneum",
+      "p_mean": 0.12,
+      "p_lo": 0.07,
+      "p_hi": 0.18,
+      "baseline_p": 0.15
+    },
+    {
+      "name": "lymph_node",
+      "p_mean": 0.25,
+      "p_lo": 0.18,
+      "p_hi": 0.33,
+      "baseline_p": 0.24
+    }
+  ],
+  "sampled_sets": [
+    {
+      "organs": [],
+      "p": 0.41
+    },
+    {
+      "organs": [
+        "liver"
+      ],
+      "p": 0.17
+    },
+    {
+      "organs": [
+        "lung"
+      ],
+      "p": 0.09
+    },
+    {
+      "organs": [
+        "liver",
+        "lung"
+      ],
+      "p": 0.06
+    }
+  ],
+  "similar_patient_count": 212,
+  "small_group_warning": false,
+  "timed": false
+}

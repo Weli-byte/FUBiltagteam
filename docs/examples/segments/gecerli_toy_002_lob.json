@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-12-03T00:00:00Z",
+  "case_id": "TOY-002",
+  "level": "lobe",
+  "segments": [
+    {
+      "id": "right",
+      "volume_ml": 980.0
+    },
+    {
+      "id": "left",
+      "volume_ml": 410.0
+    },
+    {
+      "id": "caudate",
+      "volume_ml": 28.0
+    }
+  ],
+  "method": "yapay-ornek",
+  "notes": "Asgari güvenceli çıktı (sağ/sol lob) örneği."
+}

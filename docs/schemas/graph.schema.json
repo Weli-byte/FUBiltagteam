@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Weli-byte/FUBiltagteam/docs/schemas/graph.schema.json",
+  "title": "graph.json — portal ven damar çizgesi",
+  "description": "Hastanın BT'sinden çıkarılan portal ven ağacı. Üreten: Kübra. Kullanan: Weli (simülasyon), Yusuf (3B görünüm). Koordinatlar NIfTI dünya koordinatı (RAS+, mm).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "created_at", "case_id", "source", "voxel_spacing_mm", "root_id", "nodes", "edges"],
+  "properties": {
+    "schema_version": { "const": "1.0", "description": "Şema sürümü." },
+    "created_at": { "$ref": "#/$defs/timestamp" },
+    "case_id": { "$ref": "#/$defs/case_id" },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["dataset", "mask_version"],
+      "properties": {
+        "dataset": { "type": "string", "minLength": 1, "description": "Veri seti adı (ör. CRLM, IRCAD, TOY)." },
+        "mask_version": { "type": "string", "minLength": 1, "description": "Maskenin kaynağı/sürümü (ör. gt = elle etiket, pred-v1 = nnU-Net tahmini)." }
+      }
+    },
+    "voxel_spacing_mm": {
+      "type": "array",
+      "description": "Voksel aralığı (x, y, z), mm.",
+      "items": { "type": "number", "exclusiveMinimum": 0 },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "root_id": { "type": "integer", "minimum": 0, "description": "Kök düğümün (portal giriş) id'si." },
+    "nodes": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "x", "y", "z", "type", "segment_id"],
+        "properties": {
+          "id": { "type": "integer", "minimum": 0 },
+          "x": { "type": "number", "description": "RAS+ x, mm." },
+          "y": { "type": "number", "description": "RAS+ y, mm." },
+          "z": { "type": "number", "description": "RAS+ z, mm." },
+          "type": { "enum": ["root", "branch", "leaf"] },
+          "segment_id": {
+            "description": "Couinaud segmenti 1–8; atanmamışsa veya yaprak değilse null.",
+            "oneOf": [{ "type": "integer", "minimum": 1, "maximum": 8 }, { "type": "null" }]
+          }
+        }
+      }
+    },
+    "edges": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["from", "to", "length_mm", "radius_mm"],
+        "properties": {
+          "from": { "type": "integer", "minimum": 0, "description": "Ebeveyn düğüm id'si (köke yakın uç)." },
+          "to": { "type": "integer", "minimum": 0, "description": "Çocuk düğüm id'si." },
+          "length_mm": { "type": "number", "exclusiveMinimum": 0, "description": "Damar parçası uzunluğu, mm." },
+          "radius_mm": { "type": "number", "exclusiveMinimum": 0, "description": "Ortalama yarıçap, mm." }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "timestamp": {
+      "type": "string",
+      "description": "ISO 8601 zaman damgası, saat dilimiyle (ör. 2026-12-03T10:00:00Z).",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$"
+    },
+    "case_id": {
+      "type": "string",
+      "description": "Vaka kimliği: CRLM-001, IRCAD-01 veya yapay örnek TOY-001.",
+      "pattern": "^(CRLM-\\d{3}|IRCAD-\\d{2}|TOY-\\d{3})$"
+    }
+  }
+}

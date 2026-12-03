@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Weli-byte/FUBiltagteam/docs/schemas/profile.schema.json",
+  "title": "profile.json — hasta profili (Katman 1 girdisi)",
+  "description": "Organ riski modeline verilen hasta profili. Gerçek hasta verisi içermez. Alan listesi Kübra'nın Sprint 1 karar notundan sonra Sprint 2'de gerekirse güncellenir.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "created_at", "profile_id", "age", "primary_site", "tmb", "msi_score", "msi_status", "fga", "mutations"],
+  "properties": {
+    "schema_version": { "const": "1.0" },
+    "created_at": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:\\d{2})$"
+    },
+    "profile_id": { "type": "string", "pattern": "^(P|SYN)-\\d{3,}$", "description": "Profil kimliği (P-001) veya yapay hasta (SYN-001)." },
+    "age": { "type": "number", "minimum": 0, "maximum": 120, "description": "Yaş, yıl." },
+    "primary_site": { "enum": ["colon", "rectum"], "description": "Primer tümör yeri." },
+    "tmb": { "type": "number", "minimum": 0, "description": "Tümör mutasyon yükü, mutasyon/Mb." },
+    "msi_score": {
+      "description": "MSIsensor skoru; bilinmiyorsa null.",
+      "oneOf": [{ "type": "number", "minimum": 0 }, { "type": "null" }]
+    },
+    "msi_status": { "enum": ["MSI-H", "MSS", "indeterminate"], "description": "MSI durumu (eşik docs/kurallar.md)." },
+    "fga": {
+      "description": "Genomun değişen oranı 0–1; bilinmiyorsa null.",
+      "oneOf": [{ "type": "number", "minimum": 0, "maximum": 1 }, { "type": "null" }]
+    },
+    "mutations": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["KRAS", "BRAF", "TP53", "APC", "SMAD4", "PIK3CA"],
+      "properties": {
+        "KRAS": { "enum": [0, 1] },
+        "BRAF": { "enum": [0, 1] },
+        "TP53": { "enum": [0, 1] },
+        "APC": { "enum": [0, 1] },
+        "SMAD4": { "enum": [0, 1] },
+        "PIK3CA": { "enum": [0, 1] }
+      }
+    }
+  }
+}

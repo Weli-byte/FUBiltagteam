@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-12-03T00:00:00Z",
+  "case_id": "TOY-001",
+  "params": {
+    "k": 2,
+    "n_cells": 100000,
+    "seed": 1,
+    "prune_mm": 0,
+    "radius_noise": null,
+    "loss_lambda": 0.0
+  },
+  "segments": [
+    {
+      "id": 1,
+      "p_mean": 0.125,
+      "p_lo": 0.12295,
+      "p_hi": 0.12705,
+      "volume_ml": 25.0,
+      "baseline_p": 0.017668
+    },
+    {
+      "id": 2,
+      "p_mean": 0.125,
+      "p_lo": 0.12295,
+      "p_hi": 0.12705,
+      "volume_ml": 110.0,
+      "baseline_p": 0.077739
+    },
+    {
+      "id": 3,
+      "p_mean": 0.125,
+      "p_lo": 0.12295,
+      "p_hi": 0.12705,
+      "volume_ml": 120.0,
+      "baseline_p": 0.084806
+    },
+    {
+      "id": 4,
+      "p_mean": 0.125,
+      "p_lo": 0.12295,
+      "p_hi": 0.12705,
+      "volume_ml": 160.0,
+      "baseline_p": 0.113074
+    },
+    {
+      "id": 5,
+      "p_mean": 0.125,
+      "p_lo": 0.12295,
+      "p_hi": 0.12705,
+      "volume_ml": 210.0,
+      "baseline_p": 0.14841
+    },
+    {
+      "id": 6,
+      "p_mean": 0.125,
+      "p_lo": 0.12295,
+      "p_hi": 0.12705,
+      "volume_ml": 230.0,
+      "baseline_p": 0.162544
+    },
+    {
+      "id": 7,
+      "p_mean": 0.125,
+      "p_lo": 0.12295,
+      "p_hi": 0.12705,
+      "volume_ml": 260.0,
+      "baseline_p": 0.183746
+    },
+    {
+      "id": 8,
+      "p_mean": 0.125,
+      "p_lo": 0.12295,
+      "p_hi": 0.12705,
+      "volume_ml": 300.0,
+      "baseline_p": 0.212014
+    }
+  ],
+  "lobes": {
+    "right": 0.5,
+    "left": 0.375,
+    "caudate": 0.125
+  },
+  "unassigned_fraction": 0.2,
+  "graph_perturbation": null
+}

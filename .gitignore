@@ -1,0 +1,39 @@
+# Veri ve büyük dosyalar (asla git'e girmez)
+data/
+*.nii
+*.nii.gz
+*.dcm
+*.nrrd
+
+# Model ağırlıkları
+*.pth
+*.ckpt
+*.pt
+*.onnx
+
+# Sonuçlar (büyük çıktılar yerelde kalır; teslim edilecekler ayrıca eklenir)
+results/
+
+# Gizli bilgiler
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Web
+web/node_modules/
+web/dist/
+
+# Editör / işletim sistemi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
