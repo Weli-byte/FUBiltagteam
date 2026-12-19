@@ -1,0 +1,54 @@
+:root {
+    /* Tema Renkleri (Koyu Laboratuvar) */
+    --bg: #0b101b;
+    --surface: #131b2c;
+    --surface-2: #1c263b;
+    --text: #e2e8f0;
+    --text-muted: #94a3b8;
+    --accent: #2dd4bf;
+    /* Tek vurgu rengi: turkuaz */
+    --border: #28354d;
+
+    /* 8 Couinaud Segment Rengi (Okabe-Ito, renk körlüğüne uygun) */
+    --seg-1: #E69F00;
+    --seg-2: #56B4E9;
+    --seg-3: #009E73;
+    --seg-4: #F0E442;
+    --seg-5: #0072B2;
+    --seg-6: #D55E00;
+    --seg-7: #CC79A7;
+    --seg-8: #9AA5B1;
+
+    /* Durum Rozetleri (İkon + metin ile birlikte kullanılacak) */
+    --badge-warn: #f59e0b;
+    --badge-info: #38bdf8;
+
+    /* Boşluk Ölçeği (4px tabanlı) */
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-6: 24px;
+    --space-8: 32px;
+
+    /* Yazı Tipi */
+    --font-sans: 'Inter', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+
+    /* Kenar Yarıçapı & Gölge */
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+
+    /* Hareket Dili */
+    --dur-ui: 240ms;
+    --dur-scene: 1000ms;
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    :root {
+        --dur-ui: 0.01ms;
+        --dur-scene: 0.01ms;
+    }
+}
