@@ -31,7 +31,7 @@ def write(schema: str, name: str, doc: dict) -> None:
     folder = OUT / schema
     folder.mkdir(parents=True, exist_ok=True)
     text = json.dumps(doc, ensure_ascii=False, indent=2) + "\n"
-    (folder / f"{name}.json").write_text(text, encoding="utf-8")
+    (folder / f"{name}.json").write_text(text, encoding="utf-8", newline="\n")
 
 
 def r6(x: float) -> float:
