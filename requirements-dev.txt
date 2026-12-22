@@ -1,3 +1,4 @@
+numpy==2.5.5  # sabit: Generator akışı sürümler arasında değişebilir; örnek dosyalar bayt bayt sınanıyor
 jsonschema>=4.21
 pytest>=8.0
 ruff>=0.5

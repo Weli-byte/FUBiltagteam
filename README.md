@@ -45,6 +45,8 @@ pytest -q                                   # testler
 python tools/validate.py                    # tüm örnekleri şemalara karşı sına
 python tools/validate.py dosya.json --schema graph   # kendi teslim dosyanı doğrula
 python tools/make_examples.py               # örnek dosyaları yeniden üret
+python tools/toy_tree.py --out results/toy/graph.json   # yapay ağaç (64 yaprak)
+python -m src.sim.run results/toy/graph.json --k 2 --out results/sim/   # simülasyon v0
 ruff check . && black --check .             # kod biçimi
 ```
 
