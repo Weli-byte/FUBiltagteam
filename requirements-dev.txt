@@ -1,4 +1,4 @@
-numpy==2.5.5  # sabit: Generator akışı sürümler arasında değişebilir; örnek dosyalar bayt bayt sınanıyor
+numpy==2.4.6  # sabit (Python 3.11 destekleyen son sürüm): Generator akışı sürümler arasında değişebilir; örnek dosyalar bayt bayt sınanıyor
 jsonschema>=4.21
 pytest>=8.0
 ruff>=0.5
