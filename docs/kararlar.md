@@ -10,6 +10,8 @@
 | 2026-12-03 | MSI-H eşiği: MSIsensor skoru ≥ 10 (`validate.py` bu kurala göre sınar). | Weli | Genel plan §6. Kübra'nın karar notunda teyit edilecek `[KONTROL ET]` |
 | 2026-12-03 | Küçük grup eşiği: 30 hastanın altı "yeterli veri yok" (`small_group_warning`). | Weli | Genel plan §12 |
 | 2026-12-03 | CI: her PR'de ruff, black, pytest ve `tools/validate.py` çalışır. | Weli | `.github/workflows/ci.yml` |
+| 2026-12-23 | Sprint 1 PR'leri birleşti: #7 (Weli), #8 (İdil, veri araçları ve veri kartları), #9 (Yusuf, web iskeleti) main'e birleşti. Eski kapsamın PR'leri #5 ve #6 arşiv amaçlı kapatıldı (dallar silinmedi). | Weli | Sprint 1 kapanışı |
+| 2026-12-23 | CI'a `web` işi eklendi (Node 22, `npx vitest run`). | Weli | `.github/workflows/ci.yml` |
 
 ## Bekleyen kararlar
 
