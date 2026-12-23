@@ -1,0 +1,53 @@
+﻿konu,dosya,sutun_adi,yorum,dolu_oran,eksik_oran
+Sağkalım,data_clinical_patient.txt,OS_MONTHS,Genel sağkalım süresi (ay) veya izlem sonundaki durum.,0.9955,0.0045
+Sağkalım,data_clinical_patient.txt,OS_STATUS,Genel sağkalım süresi (ay) veya izlem sonundaki durum.,1.0,0.0
+Yaş / olay zamanı,data_clinical_patient.txt,AGE_AT_EVIDENCE_OF_METS,Yaşın hangi olay sırasında ölçüldüğünü sütun adı belirtir.,0.761901,0.238099
+Yaş / olay zamanı,data_clinical_patient.txt,AGE_AT_SEQUENCING,Yaşın hangi olay sırasında ölçüldüğünü sütun adı belirtir.,0.98999,0.01001
+Yaş / olay zamanı,data_clinical_patient.txt,AGE_AT_DEATH,Yaşın hangi olay sırasında ölçüldüğünü sütun adı belirtir.,0.388865,0.611135
+Yaş / olay zamanı,data_clinical_patient.txt,AGE_AT_SURGERY,Yaşın hangi olay sırasında ölçüldüğünü sütun adı belirtir.,0.968109,0.031891
+Yaş / olay zamanı,data_clinical_patient.txt,AGE_AT_LAST_CONTACT,Yaşın hangi olay sırasında ölçüldüğünü sütun adı belirtir.,0.607022,0.392978
+Kolon / rektum,data_clinical_sample.txt,ONCOTREE_CODE,Ayrıntılı tümör sınıfının kodu.,1.0,0.0
+Örnek türü,data_clinical_sample.txt,SAMPLE_TYPE,Dizilenen örnek primer tümörden veya metastazdan gelebilir.,1.0,0.0
+Primer yer,data_clinical_sample.txt,PRIMARY_SITE,Primer tümörün anatomik bölgesi.,0.999961,3.9e-05
+Biyopsi bölgesi,data_clinical_sample.txt,METASTATIC_SITE,Metastatik örneğin alındığı yer.,0.393521,0.606479
+Kayıt kapsamı,data_clinical_sample.txt,IS_DIST_MET_MAPPED,Uzak metastaz eşleştirme göstergesi.,1.0,0.0
+Alt küme,data_clinical_sample.txt,CANCER_TYPE,Kolorektal alt kümeyi belirleyen ana sınıf.,1.0,0.0
+Kolon / rektum,data_clinical_sample.txt,CANCER_TYPE_DETAILED,Ayrıntılı tümör türü.,1.0,0.0
+FGA,data_clinical_sample.txt,FGA,Değişime uğramış genom oranı.,1.0,0.0
+MSI,data_clinical_sample.txt,MSI_SCORE,Sayısal MSI ölçümü.,0.999922,7.8e-05
+MSI,data_clinical_sample.txt,MSI_TYPE,Kaynakta raporlanan MSI sınıfı.,0.999961,3.9e-05
+Metastaz bölgesi,data_clinical_sample.txt,DMETS_DX_UNSPECIFIED,Kaynağın tanıdaki uzak metastaz göstergesi (Yes/No).,1.0,0.0
+Metastaz bölgesi,data_clinical_sample.txt,DMETS_DX_DIST_LN,Kaynağın tanıdaki uzak metastaz göstergesi (Yes/No).,1.0,0.0
+Metastaz bölgesi,data_clinical_sample.txt,DMETS_DX_LUNG,Kaynağın tanıdaki uzak metastaz göstergesi (Yes/No).,1.0,0.0
+Metastaz bölgesi,data_clinical_sample.txt,DMETS_DX_PLEURA,Kaynağın tanıdaki uzak metastaz göstergesi (Yes/No).,1.0,0.0
+Metastaz bölgesi,data_clinical_sample.txt,DMETS_DX_MEDIASTINUM,Kaynağın tanıdaki uzak metastaz göstergesi (Yes/No).,1.0,0.0
+Metastaz bölgesi,data_clinical_sample.txt,DMETS_DX_LIVER,Kaynağın tanıdaki uzak metastaz göstergesi (Yes/No).,1.0,0.0
+Metastaz bölgesi,data_clinical_sample.txt,DMETS_DX_BILIARY_TRACT,Kaynağın tanıdaki uzak metastaz göstergesi (Yes/No).,1.0,0.0
+Metastaz bölgesi,data_clinical_sample.txt,DMETS_DX_INTRA_ABDOMINAL,Kaynağın tanıdaki uzak metastaz göstergesi (Yes/No).,1.0,0.0
+Metastaz bölgesi,data_clinical_sample.txt,DMETS_DX_BOWEL,Kaynağın tanıdaki uzak metastaz göstergesi (Yes/No).,1.0,0.0
+Metastaz bölgesi,data_clinical_sample.txt,DMETS_DX_CNS_BRAIN,Kaynağın tanıdaki uzak metastaz göstergesi (Yes/No).,1.0,0.0
+Metastaz bölgesi,data_clinical_sample.txt,DMETS_DX_BONE,Kaynağın tanıdaki uzak metastaz göstergesi (Yes/No).,1.0,0.0
+Metastaz bölgesi,data_clinical_sample.txt,DMETS_DX_PNS,Kaynağın tanıdaki uzak metastaz göstergesi (Yes/No).,1.0,0.0
+Metastaz bölgesi,data_clinical_sample.txt,DMETS_DX_ADRENAL_GLAND,Kaynağın tanıdaki uzak metastaz göstergesi (Yes/No).,1.0,0.0
+Metastaz bölgesi,data_clinical_sample.txt,DMETS_DX_KIDNEY,Kaynağın tanıdaki uzak metastaz göstergesi (Yes/No).,1.0,0.0
+Metastaz bölgesi,data_clinical_sample.txt,DMETS_DX_BLADDER_UT,Kaynağın tanıdaki uzak metastaz göstergesi (Yes/No).,1.0,0.0
+Metastaz bölgesi,data_clinical_sample.txt,DMETS_DX_FEMALE_GENITAL,Kaynağın tanıdaki uzak metastaz göstergesi (Yes/No).,1.0,0.0
+Metastaz bölgesi,data_clinical_sample.txt,DMETS_DX_OVARY,Kaynağın tanıdaki uzak metastaz göstergesi (Yes/No).,1.0,0.0
+Metastaz bölgesi,data_clinical_sample.txt,DMETS_DX_MALE_GENITAL,Kaynağın tanıdaki uzak metastaz göstergesi (Yes/No).,1.0,0.0
+Metastaz bölgesi,data_clinical_sample.txt,DMETS_DX_SKIN,Kaynağın tanıdaki uzak metastaz göstergesi (Yes/No).,1.0,0.0
+Metastaz bölgesi,data_clinical_sample.txt,DMETS_DX_HEAD_NECK,Kaynağın tanıdaki uzak metastaz göstergesi (Yes/No).,1.0,0.0
+Metastaz bölgesi,data_clinical_sample.txt,DMETS_DX_BREAST,Kaynağın tanıdaki uzak metastaz göstergesi (Yes/No).,1.0,0.0
+TMB,data_clinical_sample.txt,TMB_NONSYNONYMOUS,Eş anlamlı olmayan değişikliklere dayalı mutasyon yükü.,1.0,0.0
+Seçili mutasyonlar,data_mutations.txt,Hugo_Symbol,Gen sembolü ve örnek kodu birlikte kullanılır.,1.0,0.0
+Seçili mutasyonlar,data_mutations.txt,Tumor_Sample_Barcode,Gen sembolü ve örnek kodu birlikte kullanılır.,1.0,0.0
+Olay zamanı,data_timeline_diagnosis.txt,START_DATE,Göreli zaman alanı. Dolu oranı ve zamanın başlangıcı kontrol edilir.,1.0,0.0
+Olay zamanı,data_timeline_diagnosis.txt,STOP_DATE,Göreli zaman alanı. Dolu oranı ve zamanın başlangıcı kontrol edilir.,0.0,1.0
+Kayıtlı tanı olayı,data_timeline_diagnosis.txt,SUBTYPE,Olayın bölgesi veya kaynak tanı açıklaması.,1.0,0.0
+Kayıtlı tanı olayı,data_timeline_diagnosis.txt,ICD DESCRIPTION,Olayın bölgesi veya kaynak tanı açıklaması.,1.0,0.0
+Olay zamanı,data_timeline_sequencing.txt,START_DATE,Göreli zaman alanı. Dolu oranı ve zamanın başlangıcı kontrol edilir.,1.0,0.0
+Olay zamanı,data_timeline_sequencing.txt,STOP_DATE,Göreli zaman alanı. Dolu oranı ve zamanın başlangıcı kontrol edilir.,0.0,1.0
+Olay zamanı,data_timeline_status.txt,START_DATE,Göreli zaman alanı. Dolu oranı ve zamanın başlangıcı kontrol edilir.,1.0,0.0
+Olay zamanı,data_timeline_status.txt,STOP_DATE,Göreli zaman alanı. Dolu oranı ve zamanın başlangıcı kontrol edilir.,0.0,1.0
+İzlem durumu,data_timeline_status.txt,STATUS,Zaman çizelgesindeki durum kaydı.,1.0,0.0
+Olay zamanı,data_timeline_surgery.txt,START_DATE,Göreli zaman alanı. Dolu oranı ve zamanın başlangıcı kontrol edilir.,1.0,0.0
+Olay zamanı,data_timeline_surgery.txt,STOP_DATE,Göreli zaman alanı. Dolu oranı ve zamanın başlangıcı kontrol edilir.,0.0,1.0

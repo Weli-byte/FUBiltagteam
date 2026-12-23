@@ -1,0 +1,21 @@
+dataset,class_name,label_id,common_name,portal_hepatic_split,source
+MSD_Task03,background,0,background,n/a,dataset.json nnUNet_msd-liver
+MSD_Task03,liver,1,liver,n/a,dataset.json nnUNet_msd-liver
+MSD_Task03,cancer,2,tumor,n/a,dataset.json nnUNet_msd-liver
+MSD_Task08,background,0,background,no,Kubra dataset.json 2026-12-15 labels.0
+MSD_Task08,Vessel,1,vessel_merged,no,Kubra dataset.json 2026-12-15 labels.1 Vessel
+MSD_Task08,Tumour,2,tumor,no,Kubra dataset.json 2026-12-15 labels.2 Tumour
+CRLM,Liver,BELGEDE_YOK_DICOMSEG,liver,yes,TCIA Segment Label Liver
+CRLM,Hepatic,BELGEDE_YOK_DICOMSEG,hepatic_vein,yes,TCIA Segment Label Hepatic
+CRLM,Portal,BELGEDE_YOK_DICOMSEG,portal_vein,yes,TCIA Segment Label Portal
+CRLM,Tumor_x,BELGEDE_YOK_DICOMSEG,tumor,yes,TCIA Tumor_1 Tumor_2
+HVM,hepatic_veins,separate_file,hepatic_vein,yes,Zenodo 19885789 folder Annotation_Hepatic veins
+HVM,portal_veins,separate_file,portal_vein,yes,Zenodo 19885789 folder Annotation_Portal veins
+HVM,liver_tumors,separate_file,tumor,yes,Zenodo 19885789 folder Annotation_Liver tumors
+IRCAD,portalvein,separate_mask,portal_vein,yes,ircad.fr MASKS_DICOM
+IRCAD,hepatic / venoussystem,separate_mask,hepatic_vein,yes,ircad.fr MASKS_DICOM naming varies
+TS_total,liver,5_in_v1_map,liver,partial,map_to_binary.py total
+TS_total,portal_vein_and_splenic_vein,64_in_v2_map,portal_vein,no_hepatic_in_this_class,map_to_binary.py
+TS_liver_vessels,liver_vessels,1,vessel_merged,no,map_to_binary.py
+TS_liver_vessels,liver_tumor,2,tumor,no,map_to_binary.py
+TS_liver_segments,liver_segment_1_to_8,1-8,couinaud,n/a,map_to_binary.py liver_segments
