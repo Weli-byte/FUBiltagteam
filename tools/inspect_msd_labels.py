@@ -28,8 +28,8 @@ def main() -> int:
     for path in files[: args.limit]:
         data = np.asanyarray(nib.load(str(path)).dataobj)
         values, counts = np.unique(data, return_counts=True)
-        print(f"{path.name}: {dict(zip(values.tolist(), counts.tolist()))}")
-        for v, c in zip(values.tolist(), counts.tolist()):
+        print(f"{path.name}: {dict(zip(values.tolist(), counts.tolist(), strict=True))}")
+        for v, c in zip(values.tolist(), counts.tolist(), strict=True):
             global_counts[int(v)] += int(c)
     print("toplam (taranan dosyalar):", dict(sorted(global_counts.items())))
     print("Not: sınıf adını bu sayılardan uydurma; dataset.json / belgeye bak.")

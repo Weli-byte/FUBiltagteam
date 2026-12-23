@@ -13,7 +13,6 @@ import shutil
 import sys
 from pathlib import Path
 
-
 MIN_VRAM_GB = 12.0
 MIN_DISK_GB = 100.0
 NNUNET_VARS = ("nnUNet_raw", "nnUNet_preprocessed", "nnUNet_results")
@@ -99,7 +98,10 @@ def disk_info(path: Path) -> tuple[str, bool, str]:
     fix = (
         ""
         if ok
-        else f"DÜZELT: nnU-Net yollarını en az {MIN_DISK_GB:.0f} GB boş diske taşı (şu an {free_gb:.1f} GB)."
+        else (
+            f"DÜZELT: nnU-Net yollarını en az {MIN_DISK_GB:.0f} GB boş diske taşı "
+            f"(şu an {free_gb:.1f} GB)."
+        )
     )
     return text, ok, fix
 

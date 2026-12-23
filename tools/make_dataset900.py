@@ -18,7 +18,6 @@ from pathlib import Path
 
 import numpy as np
 
-
 DATASET_NAME = "Dataset900_Deneme"
 N_CASES = 10
 SPACING_MM = (1.5, 1.5, 1.5)
