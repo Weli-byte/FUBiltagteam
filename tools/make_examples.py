@@ -4,12 +4,14 @@
 
 Üretilen:
   - 2 yapay vaka (TOY-001 simetrik, TOY-002 asimetrik): graph, simulation, ctc_paths, segments
+  - TOY-003 (tools/toy_tree.py, 64 yaprak): graph, simulation (k = 2, k = 3), ctc_paths;
+    simülasyon src/sim çekirdeğiyle üretilir
   - 3 hasta profili (P-001..P-003) ve her birine organ_risk
   - 1 model_coefficients örneği
   - Her şema için bilerek bozulmuş (gecersiz_*) örnekler
 
-Sayılar biçimi göstermek içindir. Simülasyon olasılıkları, Sprint 2'deki simülasyon kodu
-yazılmadan önce, ağaçtaki r^k kuralından analitik olarak hesaplanır.
+Sayılar biçimi göstermek içindir. TOY-001/002 simülasyon olasılıkları ağaçtaki r^k kuralından
+analitik olarak hesaplanır; TOY-003 ise Sprint 2 simülasyon çekirdeğinin gerçek çıktısıdır.
 Çıktı deterministiktir (sabit tohum, sabit created_at): tekrar çalıştırınca aynı dosyalar oluşur.
 """
 
@@ -19,9 +21,12 @@ import copy
 import json
 import math
 import random
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
 OUT = ROOT / "docs" / "examples"
 CREATED_AT = "2026-12-03T00:00:00Z"
 N_CELLS = 100_000
@@ -423,6 +428,18 @@ def main() -> None:
 
     write("ctc_paths", "gecerli_toy_001", build_ctc_paths(g1, k=2, n_paths=40, seed=1))
     write("ctc_paths", "gecerli_toy_002", build_ctc_paths(g2, k=3, n_paths=40, seed=1))
+
+    # TOY-003: derinlik 6 ikili ağaç; simülasyon gerçek çekirdekle (src/sim) üretilir.
+    from src.sim.run import build_outputs
+    from tools.toy_tree import build_toy_tree
+
+    g3 = build_toy_tree(created_at=CREATED_AT)
+    write("graph", "gecerli_toy_003", g3)
+    for k in (2, 3):
+        sim3, ctc3 = build_outputs(g3, k, n_paths=200, created_at=CREATED_AT)
+        write("simulation", f"gecerli_toy_003_k{k}", sim3)
+        if k == 2:
+            write("ctc_paths", "gecerli_toy_003", ctc3)
 
     seg1 = build_segments_segment_level()
     write("segments", "gecerli_toy_001", seg1)
