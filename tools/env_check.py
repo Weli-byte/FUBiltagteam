@@ -51,11 +51,7 @@ def torch_info() -> tuple[str, bool, str, str, str]:
         vram_gb = props.total_memory / (1024**3)
         vram = f"{vram_gb:.1f} GB"
         ok = vram_gb >= MIN_VRAM_GB
-        fix = (
-            ""
-            if ok
-            else f"DÜZELT: {MIN_VRAM_GB:.0f} GB üzeri VRAM'li GPU bul (şu an {vram})."
-        )
+        fix = "" if ok else f"DÜZELT: {MIN_VRAM_GB:.0f} GB üzeri VRAM'li GPU bul (şu an {vram})."
     else:
         ok = False
         fix = (
