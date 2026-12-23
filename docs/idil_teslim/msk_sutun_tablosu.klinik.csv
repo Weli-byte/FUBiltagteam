@@ -1,0 +1,247 @@
+dosya,satir_sayisi,sutun_adi,aciklama,veri_tipi,dolu_sayisi,dolu_oran,eksik_oran,benzersiz_deger_sayisi,ornek_degerler
+data_clinical_patient.txt,25775,PATIENT_ID,Identifier to uniquely specify a patient.,kimlik,25775,1.0,0.0,25775,[]
+data_clinical_patient.txt,25775,SEX,Sex,metin,25771,0.999845,0.000155,2,"[""Female"", ""Male""]"
+data_clinical_patient.txt,25775,RACE,The text for reporting information about race.,metin,25698,0.997013,0.002987,9,"[""White"", ""Asian-far east/indian subcont"", ""Black or african american"", ""Pt refused to answer"", ""Other""]"
+data_clinical_patient.txt,25775,OS_MONTHS,Overall survival in months since initial diagnosis,sayısal,25659,0.9955,0.0045,2247,"[""3.78"", ""13.9"", ""35.06"", ""46"", ""80.59""]"
+data_clinical_patient.txt,25775,OS_STATUS,Overall patient survival status.,metin,25775,1.0,0.0,2,"[""1:DECEASED"", ""0:LIVING""]"
+data_clinical_patient.txt,25775,AGE_AT_EVIDENCE_OF_METS,Age at First Mets Dx,sayısal,19638,0.761901,0.238099,5296,"[""39.66"", ""44.25"", ""59.44"", ""69.65"", ""68.41""]"
+data_clinical_patient.txt,25775,AGE_AT_SEQUENCING,Age at Sequencing,sayısal,25517,0.98999,0.01001,5595,"[""39.74"", ""44.44"", ""61.33"", ""74.81"", ""71.72""]"
+data_clinical_patient.txt,25775,AGE_AT_DEATH,Age at Death,sayısal,10023,0.388865,0.611135,4186,"[""40.06"", ""45.6"", ""64.25"", ""76.53"", ""82.03""]"
+data_clinical_patient.txt,25775,AGE_AT_SURGERY,Surgical Procedure Age,sayısal,24953,0.968109,0.031891,5618,"[""37.03"", ""44.42"", ""61"", ""74.64"", ""71.58""]"
+data_clinical_patient.txt,25775,AGE_AT_LAST_CONTACT,Age at Last Contact,sayısal,15646,0.607022,0.392978,4972,"[""78.43"", ""71.04"", ""63.21"", ""67.93"", ""68.3""]"
+data_clinical_sample.txt,25775,SAMPLE_ID,A unique sample identifier.,kimlik,25775,1.0,0.0,25775,[]
+data_clinical_sample.txt,25775,PATIENT_ID,Identifier to uniquely specify a patient.,kimlik,25775,1.0,0.0,25775,[]
+data_clinical_sample.txt,25775,ORGAN_SYSTEM,Organ System,metin,25775,1.0,0.0,10,"[""Breast"", ""Gynecologic"", ""Thoracic"", ""Genitourinary"", ""Developmental GI Tract""]"
+data_clinical_sample.txt,25775,ONCOTREE_CODE,Oncotree Code,metin,25775,1.0,0.0,90,"[""IDC"", ""UEC"", ""USC"", ""PLEMESO"", ""BLCA""]"
+data_clinical_sample.txt,25775,SUBTYPE,Subtype,metin,25775,1.0,0.0,50,"[""Breast Ductal HR+HER2-"", ""Uterine Endometrioid"", ""Uterine Serous"", ""Pleural Mesothelioma"", ""Bladder Urothelial""]"
+data_clinical_sample.txt,25775,SUBTYPE_ABBREVIATION,Subtype Abbreviation,metin,25775,1.0,0.0,50,"[""IDC HR+HER2-"", ""UCEC ENDO"", ""UCEC SEROUS"", ""PLMESO"", ""BLCA""]"
+data_clinical_sample.txt,25775,SAMPLE_TYPE,"The type of sample (i.e., normal, primary, met, recurrence).",metin,25775,1.0,0.0,2,"[""Primary"", ""Metastasis""]"
+data_clinical_sample.txt,25775,PRIMARY_SITE,Text term to describe the organ sub-division in an individual with cancer.,metin,25774,0.999961,3.9e-05,190,"[""Breast"", ""Uterus"", ""Lung"", ""Bladder"", ""Liver""]"
+data_clinical_sample.txt,25775,METASTATIC_SITE,The anatomic location to which the cancer has spread.,metin,10143,0.393521,0.606479,21,"[""Liver"", ""Lung"", ""Intra-Abdominal"", ""Unspecified"", ""Lymph""]"
+data_clinical_sample.txt,25775,GENE_PANEL,Gene panel.,metin,25775,1.0,0.0,3,"[""IMPACT341"", ""IMPACT410"", ""IMPACT468""]"
+data_clinical_sample.txt,25775,TUMOR_PURITY,Tumor Purity,tamsayı,25368,0.98421,0.01579,23,"[""50"", ""40"", ""30"", ""10"", ""90""]"
+data_clinical_sample.txt,25775,SAMPLE_COVERAGE,Sample coverage,tamsayı,25775,1.0,0.0,1256,"[""428"", ""281"", ""1016"", ""1147"", ""1222""]"
+data_clinical_sample.txt,25775,IS_DIST_MET_MAPPED,Metastatic patient,mantıksal,25775,1.0,0.0,2,"[""TRUE"", ""FALSE""]"
+data_clinical_sample.txt,25775,MET_COUNT,Met Count,tamsayı,25775,1.0,0.0,28,"[""2"", ""8"", ""13"", ""11"", ""3""]"
+data_clinical_sample.txt,25775,MET_SITE_COUNT,Met Site Count,tamsayı,25775,1.0,0.0,16,"[""2"", ""8"", ""5"", ""7"", ""3""]"
+data_clinical_sample.txt,25775,CANCER_TYPE,Cancer Type,metin,25775,1.0,0.0,27,"[""Breast Cancer"", ""Endometrial Cancer"", ""Mesothelioma"", ""Bladder Cancer"", ""Hepatobiliary Cancer""]"
+data_clinical_sample.txt,25775,CANCER_TYPE_DETAILED,Cancer Type Detailed,metin,25775,1.0,0.0,84,"[""Breast Invasive Ductal Carcinoma"", ""Uterine Endometrioid Carcinoma"", ""Uterine Serous Carcinoma/Uterine Papillary Serous Carcinoma"", ""Pleural Mesothelioma, Epithelioid Type"", ""Bladder Urothelial Carcinoma""]"
+data_clinical_sample.txt,25775,FGA,FGA,sayısal,25775,1.0,0.0,886,"[""0.278"", ""0.35"", ""0.388"", ""0.102"", ""0.42""]"
+data_clinical_sample.txt,25775,MSI_SCORE,MSI Score,sayısal,25773,0.999922,7.8e-05,1227,"[""2.5"", ""2.55"", ""0.72"", ""0.15"", ""1.23""]"
+data_clinical_sample.txt,25775,MSI_TYPE,MSI Type,metin,25774,0.999961,3.9e-05,4,"[""Stable"", ""Indeterminate"", ""Instable"", ""Do not report""]"
+data_clinical_sample.txt,25775,DMETS_DX_UNSPECIFIED,Distant Metastasis at Diagnosis: Unspecified,metin,25775,1.0,0.0,2,"[""No"", ""Yes""]"
+data_clinical_sample.txt,25775,DMETS_DX_DIST_LN,Distant Metastasis at Diagnosis: Distant LN,metin,25775,1.0,0.0,2,"[""No"", ""Yes""]"
+data_clinical_sample.txt,25775,DMETS_DX_LUNG,Distant Metastasis at Diagnosis: Lung,metin,25775,1.0,0.0,2,"[""No"", ""Yes""]"
+data_clinical_sample.txt,25775,DMETS_DX_PLEURA,Distant Metastasis at Diagnosis: Pleura,metin,25775,1.0,0.0,2,"[""No"", ""Yes""]"
+data_clinical_sample.txt,25775,DMETS_DX_MEDIASTINUM,Distant Metastasis at Diagnosis: Mediastinum,metin,25775,1.0,0.0,2,"[""No"", ""Yes""]"
+data_clinical_sample.txt,25775,DMETS_DX_LIVER,Distant Metastasis at Diagnosis: Liver,metin,25775,1.0,0.0,2,"[""Yes"", ""No""]"
+data_clinical_sample.txt,25775,DMETS_DX_BILIARY_TRACT,Distant Metastasis at Diagnosis: Biliary tract,metin,25775,1.0,0.0,2,"[""No"", ""Yes""]"
+data_clinical_sample.txt,25775,DMETS_DX_INTRA_ABDOMINAL,Distant Metastasis at Diagnosis: Intra-Abdominal,metin,25775,1.0,0.0,2,"[""No"", ""Yes""]"
+data_clinical_sample.txt,25775,DMETS_DX_BOWEL,Distant Metastasis at Diagnosis: Bowel,metin,25775,1.0,0.0,2,"[""No"", ""Yes""]"
+data_clinical_sample.txt,25775,DMETS_DX_CNS_BRAIN,Distant Metastasis at Diagnosis: CNS/Brain,metin,25775,1.0,0.0,2,"[""No"", ""Yes""]"
+data_clinical_sample.txt,25775,DMETS_DX_BONE,Distant Metastasis at Diagnosis: Bone,metin,25775,1.0,0.0,2,"[""Yes"", ""No""]"
+data_clinical_sample.txt,25775,DMETS_DX_PNS,Distant Metastasis at Diagnosis: PNS,metin,25775,1.0,0.0,2,"[""No"", ""Yes""]"
+data_clinical_sample.txt,25775,DMETS_DX_ADRENAL_GLAND,Distant Metastasis at Diagnosis: Adrenal Gland,metin,25775,1.0,0.0,2,"[""No"", ""Yes""]"
+data_clinical_sample.txt,25775,DMETS_DX_KIDNEY,Distant Metastasis at Diagnosis: Kidney,metin,25775,1.0,0.0,2,"[""No"", ""Yes""]"
+data_clinical_sample.txt,25775,DMETS_DX_BLADDER_UT,Distant Metastasis at Diagnosis: Bladder/UT,metin,25775,1.0,0.0,2,"[""No"", ""Yes""]"
+data_clinical_sample.txt,25775,DMETS_DX_FEMALE_GENITAL,Distant Metastasis at Diagnosis: Female Genital,metin,25775,1.0,0.0,2,"[""No"", ""Yes""]"
+data_clinical_sample.txt,25775,DMETS_DX_OVARY,Distant Metastasis at Diagnosis: Ovary,metin,25775,1.0,0.0,2,"[""No"", ""Yes""]"
+data_clinical_sample.txt,25775,DMETS_DX_MALE_GENITAL,Distant Metastasis at Diagnosis: Male Genital,metin,25775,1.0,0.0,2,"[""No"", ""Yes""]"
+data_clinical_sample.txt,25775,DMETS_DX_SKIN,Distant Metastasis at Diagnosis: Skin,metin,25775,1.0,0.0,2,"[""No"", ""Yes""]"
+data_clinical_sample.txt,25775,DMETS_DX_HEAD_NECK,Distant Metastasis at Diagnosis: Head and Neck,metin,25775,1.0,0.0,2,"[""No"", ""Yes""]"
+data_clinical_sample.txt,25775,DMETS_DX_BREAST,Distant Metastasis at Diagnosis: Breast,metin,25775,1.0,0.0,2,"[""No"", ""Yes""]"
+data_clinical_sample.txt,25775,TMB_NONSYNONYMOUS,TMB (nonsynonymous),sayısal,25775,1.0,0.0,371,"[""4.43662120239"", ""7.76408710418"", ""6.65493180359"", ""1.95743939523"", ""0.0""]"
+data_cna.txt,541,Hugo_Symbol,Gen sembolü.,metin,541,1.0,0.0,541,"[""TAP1"", ""ERRFI1"", ""STK19"", ""CRKL"", ""SCG5""]"
+data_cna_hg19.seg,1450474,ID,Dosyada alan açıklaması yok.,kimlik,1450474,1.0,0.0,25775,[]
+data_cna_hg19.seg,1450474,chrom,Dosyada alan açıklaması yok.,metin,1450474,1.0,0.0,23,"[""1"", ""2"", ""3"", ""4"", ""5""]"
+data_cna_hg19.seg,1450474,loc.start,Dosyada alan açıklaması yok.,tamsayı,1450474,1.0,0.0,7755,"[""2488138"", ""23881061"", ""27059225"", ""30535114"", ""45795044""]"
+data_cna_hg19.seg,1450474,loc.end,Dosyada alan açıklaması yok.,tamsayı,1450474,1.0,0.0,7754,"[""22587878"", ""27057869"", ""27106381"", ""43818316"", ""53811942""]"
+data_cna_hg19.seg,1450474,num.mark,Dosyada alan açıklaması yok.,tamsayı,1450474,1.0,0.0,648,"[""125"", ""8"", ""17"", ""48"", ""52""]"
+data_cna_hg19.seg,1450474,seg.mean,Dosyada alan açıklaması yok.,sayısal,1450474,1.0,0.0,40230,"[""-0.7106"", ""-0.9827"", ""-0.7486"", ""0.0277"", ""-0.7322""]"
+data_fusions.txt,10772,Hugo_Symbol,Gen sembolü.,metin,10772,1.0,0.0,2626,"[""EP300"", ""RPTOR"", ""ERG"", ""TMPRSS2"", ""ARID1B""]"
+data_fusions.txt,10772,Entrez_Gene_Id,NCBI Gene kimliği.,tamsayı,10772,1.0,0.0,1,"[""0""]"
+data_fusions.txt,10772,Center,Dosyada alan açıklaması yok.,metin,10772,1.0,0.0,1,"[""MSKCC-DMP""]"
+data_fusions.txt,10772,Tumor_Sample_Barcode,Tümör örneği kodu.,kimlik,10772,1.0,0.0,5383,[]
+data_fusions.txt,10772,Fusion,Dosyada alan açıklaması yok.,metin,10772,1.0,0.0,3127,"[""EP300-intragenic"", ""RPTOR-intragenic"", ""TMPRSS2-ERG fusion"", ""ARID1B-intragenic"", ""BAP1-intragenic""]"
+data_fusions.txt,10772,DNA_support,Dosyada alan açıklaması yok.,metin,10772,1.0,0.0,1,"[""yes""]"
+data_fusions.txt,10772,RNA_support,Dosyada alan açıklaması yok.,metin,10772,1.0,0.0,1,"[""unknown""]"
+data_fusions.txt,10772,Method,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_fusions.txt,10772,Frame,Dosyada alan açıklaması yok.,metin,10772,1.0,0.0,3,"[""in frame"", ""unknown"", ""out of frame""]"
+data_fusions.txt,10772,Comments,Dosyada alan açıklaması yok.,metin,10770,0.999814,0.000186,6726,"[""EP300 (NM_001429) rearrangement: c.4617+54_c.4780-1066del Note: The EP300 rearrangement is an intragenic deletion of exon 29. The functional significance is undetermined."", ""RPTOR (NM_020761) Rearrangement :  c.284_c.348+4045dup Note: The RPTOR Rearrangement results in the intragenic duplication of RPTOR exon 3. One of the breakpoints is within exon 3 of RPTOR. Its functional significance is undetermined."", ""TMPRSS2 (NM_001135099) - ERG (NM_004449) fusion (TMPRSS2 exons 1-2 fused with ERG exons 4-11) : c.127-511:TMPRSS2_c.40-47146:ERGdel Note: The TMPRSS2-ERG fusion is predicted to be in-frame."", ""ARID1B (NM_020732) rearrangement: c.83_c.1777-2523del Note: The ARID1B rearrangement is an intragenic deletion of exons 1-4. One of the breakpoints is within exon 1."", ""BAP1 (NM_004656) rearrangement : c.68-1_256-75del Note: The BAP1 rearrangement event results in the deleion of BAP1 exons 3-4. One of the breakpoints is within the 5 splice site of BAP1 exon3.""]"
+data_gene_panel_matrix.txt,25775,SAMPLE_ID,Örnek kodu.,kimlik,25775,1.0,0.0,25775,[]
+data_gene_panel_matrix.txt,25775,mutations,Dosyada alan açıklaması yok.,metin,25775,1.0,0.0,3,"[""IMPACT468"", ""IMPACT410"", ""IMPACT341""]"
+data_gene_panel_matrix.txt,25775,cna,Dosyada alan açıklaması yok.,metin,25775,1.0,0.0,3,"[""IMPACT468"", ""IMPACT410"", ""IMPACT341""]"
+data_mutations.txt,230419,Hugo_Symbol,Gen sembolü ve örnek kodu birlikte kullanılır.,metin,230419,1.0,0.0,492,"[""TP53"", ""FYN"", ""KDM5C"", ""KRAS"", ""RAD50""]"
+data_mutations.txt,230419,Entrez_Gene_Id,NCBI Gene kimliği.,tamsayı,230419,1.0,0.0,479,"[""7157"", ""2534"", ""8242"", ""3845"", ""10111""]"
+data_mutations.txt,230419,Center,Dosyada alan açıklaması yok.,metin,230419,1.0,0.0,1,"[""MSKCC""]"
+data_mutations.txt,230419,NCBI_Build,Referans genom sürümü.,metin,230419,1.0,0.0,1,"[""GRCh37""]"
+data_mutations.txt,230419,Chromosome,Kromozom.,metin,230419,1.0,0.0,23,"[""17"", ""6"", ""X"", ""12"", ""5""]"
+data_mutations.txt,230419,Start_Position,Dosyada alan açıklaması yok.,tamsayı,230419,1.0,0.0,137584,"[""7577121"", ""111983080"", ""53246994"", ""25380275"", ""131911521""]"
+data_mutations.txt,230419,End_Position,Dosyada alan açıklaması yok.,tamsayı,230419,1.0,0.0,136971,"[""7577121"", ""111983081"", ""53246994"", ""25380275"", ""131911521""]"
+data_mutations.txt,230419,Strand,Dosyada alan açıklaması yok.,metin,230419,1.0,0.0,1,"[""+""]"
+data_mutations.txt,230419,Consequence,Dosyada alan açıklaması yok.,metin,230418,0.999996,4e-06,82,"[""missense_variant"", ""frameshift_variant"", ""stop_gained"", ""splice_donor_variant"", ""splice_acceptor_variant""]"
+data_mutations.txt,230419,Variant_Classification,Varyant sınıfı.,metin,230419,1.0,0.0,16,"[""Missense_Mutation"", ""Frame_Shift_Ins"", ""Frame_Shift_Del"", ""Nonsense_Mutation"", ""Splice_Site""]"
+data_mutations.txt,230419,Variant_Type,Dosyada alan açıklaması yok.,metin,230419,1.0,0.0,5,"[""SNP"", ""INS"", ""DEL"", ""DNP"", ""ONP""]"
+data_mutations.txt,230419,Reference_Allele,Referans alel.,metin,230419,1.0,0.0,6303,"[""G"", ""-"", ""T"", ""C"", ""A""]"
+data_mutations.txt,230419,Tumor_Seq_Allele1,Dosyada alan açıklaması yok.,metin,230419,1.0,0.0,6303,"[""G"", ""-"", ""T"", ""C"", ""A""]"
+data_mutations.txt,230419,Tumor_Seq_Allele2,Dosyada alan açıklaması yok.,metin,230419,1.0,0.0,1282,"[""A"", ""G"", ""-"", ""T"", ""C""]"
+data_mutations.txt,230419,dbSNP_RS,Dosyada alan açıklaması yok.,metin,33754,0.14649,0.85351,9826,"[""rs121913343"", ""rs17851045"", ""rs994861872"", ""rs952998177"", ""rs11575997""]"
+data_mutations.txt,230419,dbSNP_Val_Status,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,Tumor_Sample_Barcode,Gen sembolü ve örnek kodu birlikte kullanılır.,kimlik,230419,1.0,0.0,24755,[]
+data_mutations.txt,230419,Matched_Norm_Sample_Barcode,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,Match_Norm_Seq_Allele1,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,Match_Norm_Seq_Allele2,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,Tumor_Validation_Allele1,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,Tumor_Validation_Allele2,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,Match_Norm_Validation_Allele1,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,Match_Norm_Validation_Allele2,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,Verification_Status,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,Validation_Status,Dosyada alan açıklaması yok.,metin,230419,1.0,0.0,1,"[""Unknown""]"
+data_mutations.txt,230419,Mutation_Status,Dosyada alan açıklaması yok.,metin,230419,1.0,0.0,2,"[""SOMATIC"", ""UNKNOWN""]"
+data_mutations.txt,230419,Sequencing_Phase,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,Sequence_Source,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,Validation_Method,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,Score,Dosyada alan açıklaması yok.,metin,230419,1.0,0.0,1,"[""MSK-IMPACT""]"
+data_mutations.txt,230419,BAM_File,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,Sequencer,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,t_ref_count,Dosyada alan açıklaması yok.,tamsayı,230419,1.0,0.0,2214,"[""704"", ""557"", ""747"", ""725"", ""749""]"
+data_mutations.txt,230419,t_alt_count,Dosyada alan açıklaması yok.,tamsayı,230419,1.0,0.0,1534,"[""133"", ""141"", ""85"", ""104"", ""134""]"
+data_mutations.txt,230419,n_ref_count,Dosyada alan açıklaması yok.,tamsayı,230419,1.0,0.0,1574,"[""209"", ""168"", ""173"", ""389"", ""372""]"
+data_mutations.txt,230419,n_alt_count,Dosyada alan açıklaması yok.,tamsayı,230419,1.0,0.0,47,"[""0"", ""1"", ""2"", ""9"", ""3""]"
+data_mutations.txt,230419,HGVSc,Dosyada alan açıklaması yok.,metin,227707,0.98823,0.01177,153125,"[""ENST00000269305.4:c.817C>T"", ""ENST00000368678.4:c.1466_1467insT"", ""ENST00000375401.3:c.506C>T"", ""ENST00000256078.4:c.183A>C"", ""ENST00000265335.6:c.266T>G""]"
+data_mutations.txt,230419,HGVSp,Dosyada alan açıklaması yok.,metin,219394,0.952152,0.047848,102181,"[""p.Arg273Cys"", ""p.Ile490HisfsTer5"", ""p.Ser169Phe"", ""p.Gln61His"", ""p.Val89Gly""]"
+data_mutations.txt,230419,HGVSp_Short,Dosyada alan açıklaması yok.,metin,227706,0.988226,0.011774,103855,"[""p.R273C"", ""p.I490Hfs*5"", ""p.S169F"", ""p.Q61H"", ""p.V89G""]"
+data_mutations.txt,230419,Transcript_ID,Dosyada alan açıklaması yok.,metin,230418,0.999996,4e-06,495,"[""ENST00000269305"", ""ENST00000368678"", ""ENST00000375401"", ""ENST00000256078"", ""ENST00000265335""]"
+data_mutations.txt,230419,RefSeq,Dosyada alan açıklaması yok.,metin,212900,0.923969,0.076031,433,"[""NM_001126112.2"", ""NM_004187.3"", ""NM_033360.2"", ""NM_006231.2"", ""NM_001012338.2""]"
+data_mutations.txt,230419,Protein_position,Dosyada alan açıklaması yok.,tamsayı,227553,0.987562,0.012438,4637,"[""273"", ""489"", ""169"", ""61"", ""89""]"
+data_mutations.txt,230419,Codons,Dosyada alan açıklaması yok.,metin,219514,0.952673,0.047327,10320,"[""Cgt/Tgt"", ""ccc/ccTc"", ""tCt/tTt"", ""caA/caC"", ""gTc/gGc""]"
+data_mutations.txt,230419,Exon_Number,Dosyada alan açıklaması yok.,metin,16,6.9e-05,0.999931,9,"[""1/1"", ""1/10"", ""1/16"", ""1/3"", ""1/4""]"
+data_mutations.txt,230419,COMMENTS,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,AA_MAF,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,AFR_MAF,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,ALLELE_NUM,Dosyada alan açıklaması yok.,metin,25469,0.110533,0.889467,1,"[""NEWRECORD""]"
+data_mutations.txt,230419,AMR_MAF,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,ASN_MAF,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,Allele,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,Amino_Acid_Change,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,Amino_acids,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,BIOTYPE,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,CANONICAL,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,CCDS,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,CDS_position,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,CLIN_SIG,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,Comments,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,DISTANCE,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,DOMAINS,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,EAS_MAF,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,EA_MAF,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,ENSP,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,EUR_MAF,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,EXON,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,ExAC_AF,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,ExAC_AF_AFR,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,ExAC_AF_AMR,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,ExAC_AF_EAS,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,ExAC_AF_FIN,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,ExAC_AF_NFE,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,ExAC_AF_OTH,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,ExAC_AF_SAS,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,Existing_variation,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,FILTER,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,Feature,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,Feature_type,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,GENE_PHENO,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,GMAF,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,Gene,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,HGNC_ID,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,HGVS_OFFSET,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,HIGH_INF_POS,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,IMPACT,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,INTRON,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,IS_NEW,Dosyada alan açıklaması yok.,metin,19837,0.086091,0.913909,1,"[""NEWRECORD""]"
+data_mutations.txt,230419,MA:FIS,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,MA:FImpact,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,MA:link.MSA,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,MA:link.PDB,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,MA:link.var,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,MA:protein.change,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,MINIMISED,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,MOTIF_NAME,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,MOTIF_POS,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,MOTIF_SCORE_CHANGE,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,PHENO,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,PICK,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,PUBMED,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,PolyPhen,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,SAS_MAF,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,SIFT,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,SOMATIC,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,SWISSPROT,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,SYMBOL,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,SYMBOL_SOURCE,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,TREMBL,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,TSL,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,Transcript,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,UNIPARC,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,VARIANT_CLASS,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,all_effects,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,amino_acid_change,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,cDNA_Change,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,cDNA_position,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,cdna_change,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,comments,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,n_depth,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,t_depth,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_mutations.txt,230419,transcript,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_sv.txt,6558,Sample_ID,Örnek kodu.,kimlik,6558,1.0,0.0,5293,[]
+data_sv.txt,6558,Annotation,Dosyada alan açıklaması yok.,metin,6401,0.97606,0.02394,6377,"[""EP300 (NM_001429) rearrangement: c.4617+54_c.4780-1066del"", ""RPTOR (NM_020761) Rearrangement :  c.284_c.348+4045dup"", ""TMPRSS2 (NM_001135099) - ERG (NM_004449) fusion (TMPRSS2 exons 1-2 fused with ERG exons 4-11) : c.127-511:TMPRSS2_c.40-47146:ERGdel"", ""ARID1B (NM_020732) rearrangement: c.83_c.1777-2523del"", ""BAP1 (NM_004656) rearrangement : c.68-1_256-75del""]"
+data_sv.txt,6558,Breakpoint_Type,Dosyada alan açıklaması yok.,metin,6557,0.999848,0.000152,6,"[""PRECISE"", ""IMPRECISE"", ""35332045-N_bc40"", ""35399162-N_bc20"", ""IMPPRECISE""]"
+data_sv.txt,6558,Comments,Dosyada alan açıklaması yok.,metin,6195,0.944648,0.055352,5882,"[""Note: The EP300 rearrangement is an intragenic deletion of exon 29. The functional significance is undetermined."", ""Note: The RPTOR Rearrangement results in the intragenic duplication of RPTOR exon 3. One of the breakpoints is within exon 3 of RPTOR. Its functional significance is undetermined."", ""Note: The TMPRSS2-ERG fusion is predicted to be in-frame."", ""Note: The ARID1B rearrangement is an intragenic deletion of exons 1-4. One of the breakpoints is within exon 1."", ""Note: The BAP1 rearrangement event results in the deleion of BAP1 exons 3-4. One of the breakpoints is within the 5 splice site of BAP1 exon3.""]"
+data_sv.txt,6558,Confidence_Class,Dosyada alan açıklaması yok.,metin,6558,1.0,0.0,2,"[""MANUAL_OK"", ""AUTO_OK""]"
+data_sv.txt,6558,Conn_Type,Dosyada alan açıklaması yok.,metin,6558,1.0,0.0,5,"[""3to5"", ""5to3"", ""3to3"", ""5to5"", ""3 to 3""]"
+data_sv.txt,6558,Connection_Type,Dosyada alan açıklaması yok.,metin,6558,1.0,0.0,5,"[""3to5"", ""5to3"", ""3to3"", ""5to5"", ""3 to 3""]"
+data_sv.txt,6558,Event_Info,Dosyada alan açıklaması yok.,metin,6556,0.999695,0.000305,1647,"[""Deletion of 1 exon: in frame"", ""Duplication within transcript: mid-exon"", ""Protein fusion: in frame (TMPRSS2-ERG)"", ""Deletion within transcript: mid-exon"", ""Deletion of 2 exons: out of frame""]"
+data_sv.txt,6558,Mapq,Dosyada alan açıklaması yok.,tamsayı,1,0.000152,0.999848,1,"[""60""]"
+data_sv.txt,6558,Normal_Read_Count,Dosyada alan açıklaması yok.,tamsayı,6558,1.0,0.0,4962,"[""2459"", ""394"", ""31912"", ""7520"", ""2436""]"
+data_sv.txt,6558,Normal_Variant_Count,Dosyada alan açıklaması yok.,tamsayı,6518,0.993901,0.006099,9,"[""0"", ""1"", ""2"", ""4"", ""3""]"
+data_sv.txt,6558,Paired_End_Read_Support,Dosyada alan açıklaması yok.,tamsayı,6556,0.999695,0.000305,228,"[""33"", ""16"", ""17"", ""10"", ""8""]"
+data_sv.txt,6558,Site1_Chrom,Dosyada alan açıklaması yok.,metin,6558,1.0,0.0,24,"[""22"", ""17"", ""21"", ""6"", ""3""]"
+data_sv.txt,6558,Site1_Desc,Dosyada alan açıklaması yok.,metin,6558,1.0,0.0,5596,"[""Intron of EP300(+): 54bp after exon 28"", ""Exon 3 of RPTOR(+)"", ""Intron of ERG(-): 6Kb after exon 1"", ""Exon 1 of ARID1B(+)"", ""Intron of BAP1(-): 75bp before exon 5""]"
+data_sv.txt,6558,Site1_Hugo_Symbol,Dosyada alan açıklaması yok.,metin,6558,1.0,0.0,1553,"[""EP300"", ""RPTOR"", ""ERG"", ""ARID1B"", ""BAP1""]"
+data_sv.txt,6558,Site1_Pos,Dosyada alan açıklaması yok.,tamsayı,6558,1.0,0.0,6508,"[""41568721"", ""78617546"", ""39864690"", ""157099320"", ""52442168""]"
+data_sv.txt,6558,Site1_Exon,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_sv.txt,6558,Site1_Ensembl_Transcript_Id,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_sv.txt,6558,Site2_Chrom,Dosyada alan açıklaması yok.,metin,6558,1.0,0.0,24,"[""22"", ""17"", ""21"", ""6"", ""3""]"
+data_sv.txt,6558,Site2_Desc,Dosyada alan açıklaması yok.,metin,6558,1.0,0.0,5479,"[""Intron of EP300(+): 1Kb before exon 30"", ""Intron of RPTOR(+): 4Kb after exon 3"", ""Intron of TMPRSS2(-): 511bp before exon 3"", ""Intron of ARID1B(+): 3Kb before exon 4"", ""Intron of BAP1(-): 1bp before exon 3""]"
+data_sv.txt,6558,Site2_Hugo_Symbol,Dosyada alan açıklaması yok.,metin,6558,1.0,0.0,1632,"[""EP300"", ""RPTOR"", ""TMPRSS2"", ""ARID1B"", ""BAP1""]"
+data_sv.txt,6558,Site2_Pos,Dosyada alan açıklaması yok.,tamsayı,6558,1.0,0.0,6503,"[""41571185"", ""78621655"", ""42867016"", ""157219987"", ""52443625""]"
+data_sv.txt,6558,Site2_Exon,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_sv.txt,6558,Site2_Ensembl_Transcript_Id,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_sv.txt,6558,Split_Read_Support,Dosyada alan açıklaması yok.,tamsayı,6556,0.999695,0.000305,136,"[""32"", ""33"", ""23"", ""17"", ""86""]"
+data_sv.txt,6558,Sv_Class_Name,Dosyada alan açıklaması yok.,metin,6558,1.0,0.0,5,"[""DELETION"", ""DUPLICATION"", ""INVERSION"", ""TRANSLOCATION"", ""INSERTION""]"
+data_sv.txt,6558,Sv_Desc,Dosyada alan açıklaması yok.,boş,0,0.0,1.0,0,[]
+data_sv.txt,6558,Sv_Length,Dosyada alan açıklaması yok.,tamsayı,6558,1.0,0.0,5062,"[""2464"", ""4109"", ""3002326"", ""120667"", ""1457""]"
+data_sv.txt,6558,Sv_VariantId,Dosyada alan açıklaması yok.,tamsayı,6558,1.0,0.0,6558,"[""149095"", ""164594"", ""155704"", ""156847"", ""153895""]"
+data_sv.txt,6558,Tumor_Read_Count,Dosyada alan açıklaması yok.,tamsayı,6558,1.0,0.0,4969,"[""1647"", ""500"", ""26921"", ""7921"", ""1870""]"
+data_sv.txt,6558,Tumor_Variant_Count,Dosyada alan açıklaması yok.,tamsayı,6518,0.993901,0.006099,278,"[""32"", ""16"", ""17"", ""7"", ""8""]"
+data_sv.txt,6558,Variant_Status_Name,Dosyada alan açıklaması yok.,metin,6558,1.0,0.0,1,"[""NEW_VARIANT""]"
+data_timeline_diagnosis.txt,125873,PATIENT_ID,Hasta kodu.,kimlik,125873,1.0,0.0,21841,[]
+data_timeline_diagnosis.txt,125873,START_DATE,Göreli zaman alanı. Dolu oranı ve zamanın başlangıcı kontrol edilir.,tamsayı,125873,1.0,0.0,19583,"[""24109"", ""21173"", ""28682"", ""23271"", ""21289""]"
+data_timeline_diagnosis.txt,125873,STOP_DATE,Göreli zaman alanı. Dolu oranı ve zamanın başlangıcı kontrol edilir.,boş,0,0.0,1.0,0,[]
+data_timeline_diagnosis.txt,125873,EVENT_TYPE,Kayıtlı olayın türü.,metin,125873,1.0,0.0,1,"[""DIAGNOSIS""]"
+data_timeline_diagnosis.txt,125873,SUBTYPE,Olayın bölgesi veya kaynak tanı açıklaması.,metin,125873,1.0,0.0,23,"[""Other"", ""Lung"", ""Lymph"", ""Dist Lymph"", ""Regional Lymph""]"
+data_timeline_diagnosis.txt,125873,ICD DESCRIPTION,Olayın bölgesi veya kaynak tanı açıklaması.,metin,125873,1.0,0.0,216,"[""C79.9 - Malignant melanoma, metastatic"", ""C78.01 - Metastatic lung carcinoma, right"", ""C77.9 - SECONDARY AND UNSP MALIGNANT NEOPLASM OF LYMPH NODE, UNSP"", ""C77.1 - Cancer of intrathoracic lymph nodes, secondary"", ""C77.0 - SEC AND UNSP MALIG NEOPLASM OF NODES OF HEAD, FACE AND NECK""]"
+data_timeline_sequencing.txt,25517,PATIENT_ID,Hasta kodu.,kimlik,25517,1.0,0.0,25517,[]
+data_timeline_sequencing.txt,25517,START_DATE,Göreli zaman alanı. Dolu oranı ve zamanın başlangıcı kontrol edilir.,tamsayı,25517,1.0,0.0,13410,"[""14516"", ""16233"", ""22402"", ""27326"", ""26195""]"
+data_timeline_sequencing.txt,25517,STOP_DATE,Göreli zaman alanı. Dolu oranı ve zamanın başlangıcı kontrol edilir.,boş,0,0.0,1.0,0,[]
+data_timeline_sequencing.txt,25517,EVENT_TYPE,Kayıtlı olayın türü.,metin,25517,1.0,0.0,1,"[""SEQUENCING""]"
+data_timeline_sequencing.txt,25517,SAMPLE_ID,Örnek kodu.,kimlik,25517,1.0,0.0,25517,[]
+data_timeline_status.txt,25669,PATIENT_ID,Hasta kodu.,kimlik,25669,1.0,0.0,25669,[]
+data_timeline_status.txt,25669,START_DATE,Göreli zaman alanı. Dolu oranı ve zamanın başlangıcı kontrol edilir.,tamsayı,25669,1.0,0.0,13346,"[""14631"", ""16656"", ""23469"", ""27952"", ""28648""]"
+data_timeline_status.txt,25669,STOP_DATE,Göreli zaman alanı. Dolu oranı ve zamanın başlangıcı kontrol edilir.,boş,0,0.0,1.0,0,[]
+data_timeline_status.txt,25669,EVENT_TYPE,Kayıtlı olayın türü.,metin,25669,1.0,0.0,1,"[""STATUS""]"
+data_timeline_status.txt,25669,STATUS,Zaman çizelgesindeki durum kaydı.,metin,25669,1.0,0.0,2,"[""DECEASED"", ""Age at Last Contact""]"
+data_timeline_surgery.txt,24953,PATIENT_ID,Hasta kodu.,kimlik,24953,1.0,0.0,24953,[]
+data_timeline_surgery.txt,24953,START_DATE,Göreli zaman alanı. Dolu oranı ve zamanın başlangıcı kontrol edilir.,tamsayı,24953,1.0,0.0,13311,"[""13524"", ""16226"", ""22281"", ""27264"", ""26146""]"
+data_timeline_surgery.txt,24953,STOP_DATE,Göreli zaman alanı. Dolu oranı ve zamanın başlangıcı kontrol edilir.,boş,0,0.0,1.0,0,[]
+data_timeline_surgery.txt,24953,EVENT_TYPE,Kayıtlı olayın türü.,metin,24953,1.0,0.0,1,"[""SURGERY""]"

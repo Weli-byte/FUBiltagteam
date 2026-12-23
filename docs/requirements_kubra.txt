@@ -1,0 +1,9 @@
+# Doğrudan bağımlılıklar. GPU makinede torch'u pytorch.org CUDA wheel ile kur; bu dosya CPU denemesini ezmesin.
+nnunetv2==2.8.1
+numpy>=1.26
+pandas>=2.2
+nibabel==5.5.0
+SimpleITK==2.5.8
+scipy>=1.13
+scikit-image==0.26.0
+scikit-learn==1.10.0

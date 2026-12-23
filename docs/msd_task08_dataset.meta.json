@@ -1,0 +1,23 @@
+{
+  "name": "HepaticVessel",
+  "description": "Hepatic Vessels and Tumour Segmentation",
+  "reference": "Memorial Sloan Kettering Cancer Center",
+  "licence": "CC-BY-SA 4.0",
+  "release": "1.1 14/08/2018",
+  "tensorImageSize": "3D",
+  "modality": { "0": "CT" },
+  "labels": {
+    "0": "background",
+    "1": "Vessel",
+    "2": "Tumour"
+  },
+  "numTraining": 303,
+  "numTest": 140,
+  "training_list_length": 303,
+  "test_list_length": 139,
+  "source": "Kübra kopyası dataset.json + labelsTr unique, 15 Aralık 2026 (Europe/Istanbul)",
+  "portal_hepatic_split": false,
+  "local_root_windows": "C:\\Users\\hp\\Downloads\\Task08_HepaticVessel\\Task08_HepaticVessel",
+  "nifti_unique_checked": [0, 1, 2],
+  "note": "test dizisi 139 dosya; numTest alanı 140. labelsTr glob 606 = 303 gerçek + 303 AppleDouble. Dönüştürücü ._ atlar."
+}

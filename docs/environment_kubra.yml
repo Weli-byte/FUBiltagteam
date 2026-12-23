@@ -1,0 +1,19 @@
+name: crc-meta
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - torch
+      - nnunetv2==2.8.1
+      - numpy>=1.26
+      - pandas>=2.2
+      - nibabel==5.5.0
+      - SimpleITK==2.5.8
+      - scipy>=1.13
+      - scikit-image==0.26.0
+      - scikit-learn==1.10.0
+      - lifelines
+      - skan
+      - trimesh
