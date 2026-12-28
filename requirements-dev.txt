@@ -4,3 +4,11 @@ pytest>=8.0
 ruff>=0.5
 black>=24.0
 pre-commit>=3.7
+
+# Sprint 2 (Kübra): çizge çıkarımı, 3B model, nnU-Net veri seti ve Katman 1 taban modelleri
+nibabel>=5.3          # NIfTI okuma/yazma, RAS+ yönü
+scipy>=1.13           # uzaklık dönüşümü, bağlı bileşen, yeniden örnekleme
+scikit-image>=0.24    # 3B iskeletleştirme, marching cubes
+skan>=0.12            # iskeletten dal tablosu
+trimesh>=4.4          # vessel.glb
+scikit-learn>=1.5     # Katman 1 lojistik regresyon
