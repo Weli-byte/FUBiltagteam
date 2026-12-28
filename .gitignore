@@ -14,6 +14,12 @@ data/
 # Sonuçlar (büyük çıktılar yerelde kalır; teslim edilecekler ayrıca eklenir)
 results/
 
+# nnU-Net çalışma kökleri (ham veri, ön işleme, ağırlıklar)
+work/
+nnUNet_raw/
+nnUNet_preprocessed/
+nnUNet_results/
+
 # Gizli bilgiler
 .env
 .env.*
