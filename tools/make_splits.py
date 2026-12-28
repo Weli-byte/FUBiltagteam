@@ -43,11 +43,16 @@ def patient_of(case_id: str) -> str:
 
 
 def discover_cases() -> list[str]:
-    """data/masks altındaki vaka kimlikleri (portal ven maskesi olanlar)."""
+    """data/masks altındaki vaka kimlikleri: portal ven maskesi olanlar + IRCAD'ın tamamı.
+
+    IRCAD maskesi eksik olsa bile listeye girer; yoksa test listesinin dışında kalır ve
+    make_nnunet_dataset.py onu Dataset101 eğitimine koyar (test sızıntısı).
+    """
     found = {
         folder.name
         for folder in (DATA / "masks").glob("*/*")
-        if folder.is_dir() and (folder / "portal_vein.nii.gz").exists()
+        if folder.is_dir()
+        and (folder.name.startswith("IRCAD-") or (folder / "portal_vein.nii.gz").exists())
     }
     return sorted(found)
 

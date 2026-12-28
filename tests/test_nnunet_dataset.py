@@ -174,3 +174,20 @@ def test_dry_run_dosya_yazmaz(workspace):
     run_converter(["--dataset", "101", "--dry-run"])
     assert not (workspace / "raw" / "Dataset101_LiverTumor" / "imagesTr").exists()
     assert read_rows(workspace / "results" / "case_label_coverage.csv")
+
+
+def test_sirayla_kosu_onceki_kaydi_silmez(workspace):
+    """101 sonra 102: skipped.csv ve kapsam tablosu iki veri setini de tutar, satır yinelenmez."""
+    portal = ball((10, 8, 7), 2)
+    write_case(workspace / "data", "CRLM-006", {"portal_vein": portal})  # 101'de atlanır
+    write_case(workspace / "data", "CRLM-007", {"liver": ball((12, 10, 8), 7)})  # 102'de atlanır
+    for key in ("101", "102", "102"):
+        run_converter(["--dataset", key])
+    skipped = read_rows(workspace / "results" / "skipped.csv")
+    assert [(r["dataset"], r["case_id"]) for r in skipped] == [
+        ("101", "CRLM-006"),
+        ("102", "CRLM-007"),
+    ]
+    coverage = read_rows(workspace / "results" / "case_label_coverage.csv")
+    assert {r["dataset"] for r in coverage} == {"101", "102"}
+    assert len(coverage) == 6

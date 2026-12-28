@@ -83,3 +83,17 @@ def test_dosyalar_yazilir(tmp_path, monkeypatch):
     assert "Test ile eğitim kesişimi: 0" in (tmp_path / "splits" / "bolme_ozeti.md").read_text(
         encoding="utf-8"
     )
+
+
+def test_portal_maskesi_olmayan_ircad_da_kesfedilir(tmp_path, monkeypatch):
+    """IRCAD maskesi eksik olsa da test listesine girmeli; yoksa Dataset101 eğitimine sızar."""
+    monkeypatch.setattr(make_splits, "DATA", tmp_path)
+    for case, name in (
+        ("ircad/IRCAD-07", "liver"),
+        ("crlm/CRLM-001", "portal_vein"),
+        ("crlm/CRLM-002", "liver"),
+    ):
+        folder = tmp_path / "masks" / case
+        folder.mkdir(parents=True)
+        (folder / f"{name}.nii.gz").touch()
+    assert make_splits.discover_cases() == ["CRLM-001", "IRCAD-07"]

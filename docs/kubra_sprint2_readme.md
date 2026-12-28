@@ -28,11 +28,24 @@ Bu depo ajanı **GPU'suz bir Linux konteynerinde** çalıştı ve gerçek BT ver
   `.glb` üretimi, nnU-Net dönüştürücüsü + `nnUNetv2_plan_and_preprocess -d 101 102
   --verify_dataset_integrity` (ikisi de `verify_dataset_integrity Done.`, çıkış kodu 0),
   Katman 1 taban modelleri (yapay tabloda; karaciğer sinyali AUROC ≈ 0,66, gürültü organları ≈ 0,5),
-  83 test + şema doğrulaması + ruff + black.
+  89 test + şema doğrulaması + ruff + black.
 - **Gerçek veriyle çalıştırılacak (laptop):** `docs/sprint2/BASLA_kubra.md` sırasıyla.
   Bu komutlar bitmeden tur kapanmaz; çıkan tablolar (`ts_dice.csv`, `graph_ozet.csv`,
   `demo_vakalar.csv`, `layer1_taban.csv`) ve 5 vakanın `graph.json` + `vessel.glb` dosyaları
   teslimin kendisidir.
+
+### 28 Aralık 2026: gerçek veri koşusu yapılamadı
+
+Bulut oturumu laptoptaki `idil_sprint2_raporlar` klasörüne erişemedi, bu yüzden aşağıdaki
+gerçek veri maddeleri **açık** kaldı ve hiçbir sonuç sayısı üretilmedi. Aynı oturumda ortam
+Python 3.11 ile kuruldu (`env_check.py` çıkış kodu 1: GPU yok, disk < 100 GB; beklenen) ve hat
+yapay vakalarla denenirken bulunan hatalar düzeltildi:
+
+- 101 ve 102 sırayla çalıştırılınca ikinci koşu `skipped.csv` ve `case_label_coverage.csv`
+  dosyalarındaki 101 kayıtlarını siliyordu; artık korunuyor.
+- Portal ven maskesi olmayan bir IRCAD vakası test listesine girmiyor ve Dataset101 eğitimine
+  sızıyordu; artık IRCAD'ın tamamı test listesine giriyor.
+- `BASLA_kubra.md` Windows'a göre düzeltildi (nnU-Net yolları, `PYTHONUTF8`, vaka sayımı).
 
 ## Turun bittiği an (plan kontrol listesi)
 
@@ -47,6 +60,9 @@ Bu depo ajanı **GPU'suz bir Linux konteynerinde** çalıştı ve gerçek BT ver
 
 ## Bilinen eksikler ve açık sorular
 
+- IRCAD'da kaynak `venoussystem` maskesi İdil'in dönüşümünde `hepatic_vein` adını **almaz**
+  (`docs/seri_secimi.md`, PR #13). Bu vakalarda Dataset102 test etiketinde hepatik ven arka plan
+  görünür; hepatik ven Dice'ı IRCAD'da `var_hepatic_vein = 0` ise hesaplanmamalı.
 - GPU kilidi sürüyor (`docs/hesaplama.md`): tam 5 katlı `3d_fullres` yok. Sprint 3 yedeği
   TotalSegmentator + kısa nnU-Net. Bu turun hiçbir adımı GPU gerektirmedi.
 - Çizge notları şemaya sığmıyor; ayrı dosyaya yazılıyor → Weli'nin kararı bekleniyor

@@ -15,9 +15,15 @@ py -3.11 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 py -m pip install -r requirements-dev.txt
 py -m pip install "nnunetv2==2.8.1"
-.\scripts\export_nnunet_paths.sh   # veya nnUNet_* değişkenlerini kullanıcı ortamına yaz
+$env:PYTHONUTF8 = "1"               # yoksa çıktı dosyaya/ajana yönlenince "→" yüzünden çöker
+$env:nnUNet_raw = "$PWD\work\nnUNet_raw"
+$env:nnUNet_preprocessed = "$PWD\work\nnUNet_preprocessed"
+$env:nnUNet_results = "$PWD\work\nnUNet_results"
 py tools/env_check.py
 ```
+
+Bu değişkenler yalnızca açık PowerShell penceresinde geçerlidir; yeni pencerede yeniden yaz.
+(`scripts/export_nnunet_paths.sh` yalnızca bash içindir.)
 
 `env_check.py` GPU yoksa çıkış kodu 1 verir; bu beklenen (bkz. `docs/hesaplama.md`). Bu turun
 hiçbir adımı GPU gerektirmez: eğitim Sprint 3'te.
@@ -35,7 +41,8 @@ results/qc_report.csv
 results/msk_crc.csv
 ```
 
-Kontrol: `py -c "import pathlib; print(len(list(pathlib.Path('data/masks').glob('*/*'))))"` → 217.
+Kontrol: `py -c "import pathlib; print(len(list(pathlib.Path('data/nifti').glob('*/*/ct.nii.gz'))))"` → 217.
+(`data/masks/*/*` 434 klasör verir: 217 elle etiket + 217 TotalSegmentator.)
 
 ## 2) Bölme planı (önce bu: test listesi her şeyin girdisidir)
 
@@ -49,10 +56,15 @@ py tools/make_splits.py
 ## 3) nnU-Net veri setleri
 
 ```powershell
-py tools/make_nnunet_dataset.py --dataset both
+py tools/make_nnunet_dataset.py --dataset 101
 nnUNetv2_plan_and_preprocess -d 101 --verify_dataset_integrity -np 2
+# 101 bitince work/ altındaki Dataset101 klasörlerini taşı veya temizle, sonra:
+py tools/make_nnunet_dataset.py --dataset 102
 nnUNetv2_plan_and_preprocess -d 102 --verify_dataset_integrity -np 2
 ```
+
+`make_nnunet_dataset.py` atlanan vaka varsa çıkış kodu 1 verir; bu hata değildir,
+`results/skipped.csv` dosyasına bakıp devam et. İkinci koşu birincinin satırlarını korur.
 
 Çıktı: `$nnUNet_raw/Dataset101_LiverTumor`, `$nnUNet_raw/Dataset102_LiverVessel`,
 `results/skipped.csv` (atlananlar ve nedenleri), `results/case_label_coverage.csv`.

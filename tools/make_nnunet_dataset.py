@@ -250,6 +250,17 @@ def write_csv(path: Path, rows: list[dict]) -> None:
         writer.writerows(rows)
 
 
+def keep_other_datasets(path: Path, keys: list[str]) -> list[dict]:
+    """Önceki koşudan, bu koşuda işlenmeyen veri setlerinin satırları.
+
+    101 ve 102 disk yüzünden sırayla çalıştırılır; ikinci koşu birincinin kaydını silmemeli.
+    """
+    if not path.exists():
+        return []
+    with path.open(encoding="utf-8-sig", newline="") as handle:
+        return [r for r in csv.DictReader(handle) if r.get("dataset") not in (None, "", *keys)]
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="nnU-Net veri setlerini kurar (101 ve 102).")
     parser.add_argument("--dataset", choices=["101", "102", "both"], default="both")
@@ -271,8 +282,9 @@ def main(argv: list[str] | None = None) -> int:
         coverage += case_rows
         skipped += skip_rows
 
-    write_csv(OUT / "case_label_coverage.csv", coverage)
-    write_csv(OUT / "skipped.csv", skipped)
+    for name, rows in (("case_label_coverage.csv", coverage), ("skipped.csv", skipped)):
+        merged = keep_other_datasets(OUT / name, keys) + rows
+        write_csv(OUT / name, sorted(merged, key=lambda r: (r["dataset"], r["case_id"])))
     label_map = read_label_map()
     if not label_map:
         print("UYARI: docs/label_map.csv okunamadı (sınıf eşlemesi belgelenemedi)")
